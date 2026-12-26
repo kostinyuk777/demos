@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бурун — Бурение скважин на воду в Екатеринбурге</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-cormorant { font-family: 'Cormorant Garamond', serif; }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeUp { animation: fadeUp 0.9s ease-out forwards; }
+        .animate-delay-1 { animation-delay: 0.15s; opacity: 0; }
+        .animate-delay-2 { animation-delay: 0.3s; opacity: 0; }
+        .animate-delay-3 { animation-delay: 0.45s; opacity: 0; }
+        .animate-delay-4 { animation-delay: 0.6s; opacity: 0; }
+    </style>
+</head>
+<body class="bg-[#F5F1EB] text-[#1C1917] antialiased overflow-x-hidden">
+    <div class="relative min-h-screen flex flex-col">
+        <header class="relative z-50 px-6 lg:px-12 py-5 animate-fadeUp">
+            <div class="max-w-[1440px] mx-auto flex items-center justify-between">
+                <div class="text-2xl font-semibold tracking-tight text-[#1C1917]">Бурун</div>
+                <nav class="hidden lg:flex items-center gap-10 text-[15px] font-medium text-[#1C1917]/70">
+                    <a href="#services" class="hover:text-[#1C1917] transition-all duration-300">Услуги</a>
+                    <a href="#about" class="hover:text-[#1C1917] transition-all duration-300">О компании</a>
+                    <a href="#contacts" class="hover:text-[#1C1917] transition-all duration-300">Контакты</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+79028700232" class="hidden md:block text-[15px] font-semibold text-[#1C1917]">+7 (902) 870-02-32</a>
+                    <a href="https://t.me/mapsyandex" target="_blank" class="inline-flex items-center gap-2 bg-[#1C1917] hover:bg-[#292524] text-white rounded-full px-6 py-2.5 text-[15px] font-medium transition-all duration-500 hover:shadow-lg hover:-translate-y-0.5">
+                        Написать
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <main class="relative z-10 flex-1 flex items-center px-6 lg:px-12 py-16 lg:py-0">
+            <div class="max-w-[1440px] mx-auto w-full grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="space-y-8">
+                    <div class="inline-flex items-center gap-2 bg-white/60 backdrop-blur-sm border border-[#1C1917]/10 rounded-full px-4 py-1.5 text-[13px] font-medium text-[#1C1917]/80 animate-fadeUp animate-delay-1">
+                        <span class="text-amber-600">★</span>
+                        <span>4.2</span>
+                        <span class="text-[#1C1917]/40">•</span>
+                        <span>Екатеринбург</span>
+                    </div>
+
+                    <h1 class="font-cormorant text-5xl md:text-6xl lg:text-7xl font-medium tracking-[-0.02em] leading-[0.95] text-[#1C1917] animate-fadeUp animate-delay-2">
+                        Бурение скважин на воду под ключ
+                    </h1>
+
+                    <p class="text-[17px] leading-relaxed text-[#1C1917]/65 max-w-xl animate-fadeUp animate-delay-3">
+                        Профессиональное бурение с гарантией качества и прозрачным расчётом стоимости на каждом этапе работ
+                    </p>
+
+                    <div class="space-y-4 animate-fadeUp animate-delay-3">
+                        <div class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#1C1917] mt-2.5"></div>
+                            <p class="text-[15px] text-[#1C1917]/75">Выезд специалиста и геологическая разведка участка</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#1C1917] mt-2.5"></div>
+                            <p class="text-[15px] text-[#1C1917]/75">Современное буровое оборудование и опытная бригада</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#1C1917] mt-2.5"></div>
+                            <p class="text-[15px] text-[#1C1917]/75">Полный комплекс работ от бурения до обустройства скважины</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2 animate-fadeUp animate-delay-4">
+                        <a href="#form" class="inline-flex items-center gap-2 bg-[#1C1917] hover:bg-[#292524] text-white rounded-full px-8 py-4 text-[15px] font-semibold transition-all duration-500 hover:shadow-xl hover:-translate-y-1">
+                            Рассчитать стоимость
+                            <span class="text-lg">↗</span>
+                        </a>
+                        <div class="flex items-center gap-2 text-[14px] text-[#1C1917]/60">
+                            <span>22 отзыва</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative animate-fadeUp animate-delay-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="relative rounded-2xl overflow-hidden h-64 group">
+                                <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?auto=format&fit=crop&w=800&q=85" alt="Буровая установка" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="bg-white/80 backdrop-blur-sm border border-[#1C1917]/10 rounded-2xl p-6 transition-all duration-500 hover:shadow-lg hover:-translate-y-1">
+                                <div class="text-[13px] font-medium text-[#1C1917]/60 mb-2">Гарантия</div>
+                                <div class="text-2xl font-semibold text-[#1C1917]">3 года</div>
+                                <div class="text-[14px] text-[#1C1917]/65 mt-1">на все виды работ</div>
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-8">
+                            <div class="bg-white/80 backdrop-blur-sm border border-[#1C1917]/10 rounded-2xl p-6 transition-all duration-500 hover:shadow-lg hover:-translate-y-1">
+                                <div class="text-[13px] font-medium text-[#1C1917]/60 mb-2">Срок бурения</div>
+                                <div class="text-2xl font-semibold text-[#1C1917]">1–2 дня</div>
+                                <div class="text-[14px] text-[#1C1917]/65 mt-1">в зависимости от глубины</div>
+                            </div>
+                            <div class="relative rounded-2xl overflow-hidden h-72 group">
+                                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=85" alt="Готовая скважина" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#1C1917]/40 to-transparent"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="relative z-50 px-6 lg:px-12 py-4 border-t border-[#1C1917]/10">
+            <div class="max-w-[1440px] mx-auto text-center text-[13px] text-[#1C1917]/50">
+                Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (<a href="https://kostinyuk.netlify.app" target="_blank" class="hover:text-[#1C1917]/80 transition-colors duration-300">kostinyuk.netlify.app</a>)
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
