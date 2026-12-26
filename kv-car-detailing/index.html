@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kv. Car Detailing — Премиальный детейлинг в Екатеринбурге</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; overflow-x: hidden; background: #0a0a0a; }
+.playfair { font-family: 'Playfair Display', serif; }
+.hero-section { min-height: 100vh; position: relative; }
+.parallax-layer { transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.fade-in { opacity: 0; transform: translateY(30px); animation: fadeInUp 1s forwards; }
+@keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+.fade-in-delay-1 { animation-delay: 0.2s; }
+.fade-in-delay-2 { animation-delay: 0.4s; }
+.fade-in-delay-3 { animation-delay: 0.6s; }
+.fade-in-delay-4 { animation-delay: 0.8s; }
+.btn-hover { transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1); }
+.btn-hover:hover { transform: translateY(-2px); box-shadow: 0 20px 40px rgba(212, 175, 55, 0.3); }
+.rating-widget { backdrop-filter: blur(20px); background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.12); }
+.image-frame { overflow: hidden; border-radius: 24px; box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6); }
+.star-gold { color: #D4AF37; }
+.messenger-btn { transition: all 0.3s ease; }
+.messenger-btn:hover { transform: scale(1.05); background: rgba(212, 175, 55, 0.15); }
+</style>
+</head>
+<body class="text-white">
+
+<div class="hero-section relative">
+<nav class="fixed top-0 left-0 right-0 z-50 px-6 lg:px-12 py-6 fade-in" style="background: linear-gradient(180deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%);">
+<div class="max-w-[1600px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-8">
+<h1 class="text-2xl lg:text-3xl font-bold tracking-tight">Kv. <span class="text-[#D4AF37]">Car Detailing</span></h1>
+<a href="tel:+73432222219" class="hidden lg:block text-sm font-medium hover:text-[#D4AF37] transition">+7 (343) 222-22-19</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="https://t.me/kvcardetailing" target="_blank" class="messenger-btn px-4 py-2 rounded-full border border-white/20 text-sm font-medium">Telegram</a>
+<a href="https://t.me/mapsyandex" target="_blank" class="messenger-btn px-4 py-2 rounded-full border border-white/20 text-sm font-medium hidden lg:block">Яндекс Карты</a>
+</div>
+</div>
+</nav>
+
+<div class="max-w-[1600px] mx-auto px-6 lg:px-12 pt-32 pb-20 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center min-h-screen">
+<div class="parallax-layer" data-speed="0.5">
+<div class="space-y-8">
+<div class="fade-in">
+<div class="inline-block px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-medium tracking-wider uppercase mb-6">Екатеринбург</div>
+<h2 class="playfair text-5xl lg:text-7xl font-bold leading-[1.1] mb-6">Премиальный<br/>детейлинг<br/><span class="text-[#D4AF37]">вашего авто</span></h2>
+<p class="text-lg lg:text-xl text-gray-400 max-w-xl leading-relaxed">Профессиональная защита, восстановление и уход за автомобилем на уровне мировых стандартов</p>
+</div>
+
+<div class="space-y-4 fade-in fade-in-delay-1">
+<div class="flex items-start gap-4">
+<div class="w-1.5 h-1.5 rounded-full bg-[#D4AF37] mt-2.5"></div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Керамическая защита премиум-класса</h3>
+<p class="text-gray-500 text-sm">Долговечное покрытие с гидрофобным эффектом</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-1.5 h-1.5 rounded-full bg-[#D4AF37] mt-2.5"></div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Полировка и коррекция ЛКП</h3>
+<p class="text-gray-500 text-sm">Устранение дефектов и восстановление блеска</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-1.5 h-1.5 rounded-full bg-[#D4AF37] mt-2.5"></div>
+<div>
+<h3 class="font-semibold text-lg mb-1">Химчистка салона и детейлинг интерьера</h3>
+<p class="text-gray-500 text-sm">Глубокая очистка с сохранением материалов</p>
+</div>
+</div>
+</div>
+
+<div class="flex flex-col sm:flex-row gap-4 fade-in fade-in-delay-2">
+<button class="btn-hover group bg-[#D4AF37] text-black px-8 py-5 rounded-full font-semibold text-lg flex items-center justify-center gap-3">
+Записаться на детейлинг
+<span class="inline-block transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
+</button>
+<a href="tel:+73432222219" class="btn-hover bg-white/5 border border-white/20 px-8 py-5 rounded-full font-semibold text-lg text-center hover:bg-white/10">Позвонить</a>
+</div>
+</div>
+</div>
+
+<div class="parallax-layer relative" data-speed="-0.3">
+<div class="fade-in fade-in-delay-3">
+<div class="image-frame relative">
+<img src="https://images.unsplash.com/photo-1619405399517-d7fce0f13302?w=800&h=1000&fit=crop&q=90" alt="Премиальный детейлинг автомобиля" class="w-full h-[600px] object-cover">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+</div>
+
+<div class="rating-widget absolute -bottom-6 -left-6 p-6 rounded-2xl fade-in fade-in-delay-4">
+<div class="flex items-center gap-3 mb-2">
+<div class="flex gap-1">
+<span class="star-gold text-xl">★</span>
+<span class="star-gold text-xl">★</span>
+<span class="star-gold text-xl">★</span>
+<span class="star-gold text-xl">★</span>
+<span class="star-gold text-xl">★</span>
+</div>
+<span class="text-3xl font-bold">5.0</span>
+</div>
+<p class="text-sm text-gray-400">На основе <span class="text-white font-semibold">189 отзывов</span></p>
+<p class="text-xs text-gray-500 mt-1">Яндекс Карты • Екатеринбург</p>
+</div>
+
+<div class="absolute -top-6 -right-6 bg-[#D4AF37] text-black px-6 py-4 rounded-2xl shadow-2xl fade-in fade-in-delay-4">
+<p class="text-xs font-semibold uppercase tracking-wider mb-1">Работаем</p>
+<p class="text-lg font-bold">Ежедневно</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<footer class="fixed bottom-0 left-0 right-0 z-40 px-6 py-4 text-center text-xs text-gray-600" style="background: linear-gradient(0deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%);">
+<p>Интерактивный концепт создан специально для компании • Дизайн и разработка: <a href="https://kostinyuk.netlify.app" target="_blank" class="text-[#D4AF37] hover:underline">Валерия Костинюк</a> (kostinyuk.netlify.app)</p>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+const parallaxLayers = document.querySelectorAll('.parallax-layer');
+const heroSection = document.querySelector('.hero-section');
+
+heroSection.addEventListener('mousemove', (e) => {
+const { clientX, clientY } = e;
+const { innerWidth, innerHeight } = window;
+const xPos = (clientX / innerWidth - 0.5) * 2;
+const yPos = (clientY / innerHeight - 0.5) * 2;
+
+parallaxLayers.forEach((layer) => {
+const speed = parseFloat(layer.dataset.speed) || 0;
+const x = xPos * speed * 30;
+const y = yPos * speed * 30;
+layer.style.transform = `translate(${x}px, ${y}px)`;
+});
+});
+
+const buttons = document.querySelectorAll('.btn-hover');
+buttons.forEach(btn => {
+btn.addEventListener('mouseenter', function() {
+this.style.transform = 'translateY(-2px) scale(1.02)';
+});
+btn.addEventListener('mouseleave', function() {
+this.style.transform = 'translateY(0) scale(1)';
+});
+});
+
+const messengerBtns = document.querySelectorAll('.messenger-btn');
+messengerBtns.forEach(btn => {
+btn.addEventListener('click', function(e) {
+this.style.transform = 'scale(0.95)';
+setTimeout(() => {
+this.style.transform = 'scale(1)';
+}, 150);
+});
+});
+});
+</script>
+
+</body>
+</html>
