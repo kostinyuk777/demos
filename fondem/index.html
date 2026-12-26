@@ -7,147 +7,139 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
         body {
             font-family: 'Manrope', sans-serif;
-            overflow-x: hidden;
         }
         .font-cormorant {
             font-family: 'Cormorant Garamond', serif;
         }
-        .floating-card {
-            transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            transform-style: preserve-3d;
-        }
-        .fade-in {
-            opacity: 0;
-            transform: translateY(30px);
-            animation: fadeInUp 1.2s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
-        }
-        .fade-in-delay-1 {
-            animation-delay: 0.2s;
-        }
-        .fade-in-delay-2 {
-            animation-delay: 0.4s;
-        }
-        .fade-in-delay-3 {
-            animation-delay: 0.6s;
-        }
-        @keyframes fadeInUp {
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
             to {
                 opacity: 1;
                 transform: translateY(0);
             }
         }
-        .image-tile {
-            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        .animate-fadeUp {
+            animation: fadeUp 0.8s ease-out forwards;
         }
-        .image-tile:hover {
-            transform: scale(1.05);
+        .delay-100 {
+            animation-delay: 0.1s;
+            opacity: 0;
+        }
+        .delay-200 {
+            animation-delay: 0.2s;
+            opacity: 0;
+        }
+        .delay-300 {
+            animation-delay: 0.3s;
+            opacity: 0;
+        }
+        .delay-400 {
+            animation-delay: 0.4s;
+            opacity: 0;
         }
     </style>
 </head>
-<body class="bg-[#F4F0EA] text-[#1C1917]">
-    <div class="min-h-screen relative overflow-hidden">
-        <header class="fixed top-0 left-0 right-0 z-50 px-6 md:px-12 py-6">
+<body class="bg-[#F5F1EB] text-[#1C1917] antialiased">
+    <div class="min-h-screen flex flex-col">
+        <header class="relative z-50 px-6 lg:px-12 py-6">
             <div class="max-w-[1600px] mx-auto flex items-center justify-between">
-                <div class="text-2xl font-bold tracking-tight text-[#1C1917]">Fondem</div>
-                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#1C1917]/70">
-                    <a href="#" class="hover:text-[#1C1917] transition-colors">Портфолио</a>
-                    <a href="#" class="hover:text-[#1C1917] transition-colors">Услуги</a>
-                    <a href="#" class="hover:text-[#1C1917] transition-colors">О нас</a>
-                    <a href="#" class="hover:text-[#1C1917] transition-colors">Контакты</a>
+                <div class="text-2xl font-semibold tracking-tight text-[#1C1917]">Fondem</div>
+                <nav class="hidden lg:flex items-center gap-10 text-sm text-[#1C1917]/70">
+                    <a href="#services" class="hover:text-[#1C1917] transition-all duration-500">Услуги</a>
+                    <a href="#portfolio" class="hover:text-[#1C1917] transition-all duration-500">Портфолио</a>
+                    <a href="#contacts" class="hover:text-[#1C1917] transition-all duration-500">Контакты</a>
                 </nav>
                 <div class="flex items-center gap-4">
-                    <a href="tel:+79920004988" class="hidden md:block text-sm font-semibold text-[#1C1917]">+7 (992) 000-49-88</a>
-                    <a href="https://t.me/fondemru" target="_blank" class="w-10 h-10 rounded-full bg-[#1C1917] flex items-center justify-center text-white hover:bg-[#1C1917]/80 transition-colors">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM16.64 8.8C16.49 10.38 15.84 14.22 15.51 15.99C15.37 16.74 15.09 16.99 14.83 17.02C14.25 17.07 13.81 16.64 13.25 16.27C12.37 15.69 11.87 15.33 11.02 14.77C10.03 14.12 10.67 13.76 11.24 13.18C11.39 13.03 13.95 10.7 14 10.49C14.0069 10.4582 14.006 10.4252 13.9973 10.3938C13.9886 10.3624 13.9724 10.3337 13.95 10.31C13.89 10.26 13.81 10.28 13.74 10.29C13.65 10.31 12.25 11.24 9.52 13.08C9.12 13.35 8.76 13.49 8.44 13.48C8.08 13.47 7.4 13.28 6.89 13.11C6.26 12.91 5.77 12.8 5.81 12.45C5.83 12.27 6.08 12.09 6.55 11.9C9.47 10.63 11.41 9.79 12.38 9.39C15.16 8.23 15.73 8.03 16.11 8.03C16.19 8.03 16.38 8.05 16.5 8.15C16.6 8.23 16.63 8.34 16.64 8.42C16.63 8.48 16.65 8.66 16.64 8.8Z" fill="currentColor"/>
-                        </svg>
-                    </a>
-                    <a href="https://wa.me/79920004988" target="_blank" class="px-6 py-3 bg-white rounded-full text-sm font-semibold text-[#1C1917] hover:bg-white/90 transition-all shadow-sm">Написать</a>
+                    <a href="tel:+79920004988" class="hidden md:block text-sm font-medium text-[#1C1917]">+7 (992) 000-49-88</a>
+                    <a href="https://t.me/fondemru" class="bg-[#1C1917] text-white rounded-full px-6 py-2.5 text-sm font-medium hover:bg-[#1C1917]/90 transition-all duration-500 hover:scale-105">Написать в Telegram</a>
                 </div>
             </div>
         </header>
 
-        <main class="max-w-[1600px] mx-auto px-6 md:px-12 pt-32 pb-20">
-            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <main class="flex-1 px-6 lg:px-12 pb-20">
+            <div class="max-w-[1600px] mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-center mt-8 lg:mt-16">
                 <div class="space-y-8">
-                    <div class="space-y-6 fade-in">
-                        <h1 class="font-cormorant uppercase text-5xl md:text-6xl xl:text-7xl leading-[0.95] text-[#1C1917] font-semibold">
-                            Мебель на заказ<br/>в Екатеринбурге
-                        </h1>
-                        <p class="text-lg md:text-xl text-[#1C1917]/60 leading-relaxed max-w-xl">
-                            Создаём уникальные решения для вашего интерьера. От эскиза до установки за 14 дней.
-                        </p>
+                    <div class="inline-flex items-center gap-2 bg-white/60 backdrop-blur-sm rounded-full px-4 py-2 text-sm text-[#1C1917]/70 animate-fadeUp">
+                        <span class="text-yellow-600">★</span>
+                        <span>4.3 • Екатеринбург</span>
                     </div>
 
-                    <div class="bg-[#1C1917] text-white rounded-2xl p-8 space-y-6 fade-in fade-in-delay-1">
+                    <h1 class="font-cormorant text-5xl md:text-6xl lg:text-7xl font-medium tracking-[-0.02em] leading-[0.95] text-[#1C1917] animate-fadeUp delay-100">
+                        Мебель на заказ для вашего пространства
+                    </h1>
+
+                    <p class="text-lg md:text-xl text-[#1C1917]/65 leading-relaxed max-w-xl animate-fadeUp delay-200">
+                        Создаём уникальные решения для дома и бизнеса. Индивидуальный подход к каждому проекту.
+                    </p>
+
+                    <div class="space-y-4 animate-fadeUp delay-300">
+                        <div class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#1C1917] mt-2.5"></div>
+                            <p class="text-[#1C1917]/75">Проектирование с учётом ваших потребностей</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#1C1917] mt-2.5"></div>
+                            <p class="text-[#1C1917]/75">Качественные материалы и фурнитура</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#1C1917] mt-2.5"></div>
+                            <p class="text-[#1C1917]/75">Монтаж и гарантийное обслуживание</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-4 animate-fadeUp delay-400">
+                        <a href="https://wa.me/79920004988?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5" class="bg-[#1C1917] text-white rounded-full px-8 py-4 text-base font-medium hover:bg-[#1C1917]/90 transition-all duration-500 hover:scale-105 inline-flex items-center gap-2">
+                            Обсудить проект
+                            <span class="text-lg">↗</span>
+                        </a>
                         <div class="flex items-center gap-3">
-                            <div class="flex">
-                                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                </svg>
-                                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                </svg>
-                                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                </svg>
-                                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                </svg>
-                                <svg class="w-5 h-5 text-amber-400/40" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                </svg>
-                            </div>
-                            <span class="text-2xl font-bold">4.3</span>
-                            <span class="text-white/60 text-sm">на основе 9 отзывов</span>
+                            <a href="https://t.me/fondemru" class="w-11 h-11 rounded-full border border-[#1C1917]/20 flex items-center justify-center hover:border-[#1C1917] hover:scale-110 transition-all duration-500">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-.962 3.767-1.362 5.001-.169.521-.506.695-.83.713-.704.035-1.237-.464-1.918-.908-1.067-.695-1.669-1.127-2.703-1.805-1.195-.783-.421-1.213.261-1.916.179-.184 3.278-3.006 3.339-3.262.008-.032.014-.151-.056-.214-.07-.063-.174-.041-.248-.024-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.241-1.865-.44-.752-.244-1.349-.373-1.297-.788.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.015 3.333-1.386 4.025-1.627 4.477-1.635.099-.002.321.023.465.141.121.099.154.232.17.326.016.094.036.308.02.475z"/></svg>
+                            </a>
+                            <a href="https://wa.me/79920004988?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5" class="w-11 h-11 rounded-full border border-[#1C1917]/20 flex items-center justify-center hover:border-[#1C1917] hover:scale-110 transition-all duration-500">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            </a>
                         </div>
-                        <div class="grid grid-cols-2 gap-6">
-                            <div>
-                                <div class="text-3xl font-bold mb-1">12+</div>
-                                <div class="text-white/70 text-sm">лет опыта в производстве мебели</div>
-                            </div>
-                            <div>
-                                <div class="text-3xl font-bold mb-1">500+</div>
-                                <div class="text-white/70 text-sm">реализованных проектов</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-wrap gap-4 fade-in fade-in-delay-2">
-                        <a href="https://wa.me/79920004988" class="px-8 py-4 bg-[#1C1917] text-white rounded-full text-base font-semibold hover:bg-[#1C1917]/90 transition-all shadow-lg hover:shadow-xl">
-                            Рассчитать стоимость
-                        </a>
-                        <a href="#portfolio" class="px-8 py-4 bg-white text-[#1C1917] rounded-full text-base font-semibold hover:bg-white/80 transition-all shadow-sm">
-                            Посмотреть работы
-                        </a>
                     </div>
                 </div>
 
-                <div class="relative fade-in fade-in-delay-3">
+                <div class="relative animate-fadeUp delay-400">
                     <div class="grid grid-cols-2 gap-4">
                         <div class="space-y-4">
-                            <div class="rounded-2xl overflow-hidden h-64 image-tile">
-                                <img src="https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Кухня на заказ" class="w-full h-full object-cover">
+                            <div class="relative overflow-hidden rounded-3xl h-72 group">
+                                <img src="https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Мебель" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
                             </div>
-                            <div class="rounded-2xl overflow-hidden h-80 image-tile relative">
-                                <img src="https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Шкаф-купе" class="w-full h-full object-cover">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold text-[#1C1917]">
-                                    Гарантия 3 года
-                                </div>
+                            <div class="bg-white/60 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/80 transition-all duration-500 hover:scale-105">
+                                <div class="text-sm text-[#1C1917]/60 mb-1">Гарантия</div>
+                                <div class="text-2xl font-semibold text-[#1C1917]">До 3 лет</div>
                             </div>
                         </div>
                         <div class="space-y-4 pt-12">
-                            <div class="rounded-2xl overflow-hidden h-80 image-tile">
-                                <img src="https://images.pexels.com/photos/2029667/pexels-photo-2029667.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Гардеробная" class="w-full h-full object-cover">
+                            <div class="bg-white/60 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/80 transition-all duration-500 hover:scale-105">
+                                <div class="text-sm text-[#1C1917]/60 mb-1">Срок изготовления</div>
+                                <div class="text-2xl font-semibold text-[#1C1917]">От 14 дней</div>
                             </div>
-                            <div class="rounded-2xl overflow-hidden h-64 image-tile relative">
-                                <img src="https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto
+                            <div class="relative overflow-hidden rounded-3xl h-72 group">
+                                <img src="https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Интерьер" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="px-6 lg:px-12 py-6 border-t border-[#1C1917]/10">
+            <div class="max-w-[1600px] mx-auto text-center text-xs text-[#1C1917]/50">
+                Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
