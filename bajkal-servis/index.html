@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Байкал Сервис — Грузоперевозки и переезды в Екатеринбурге</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Manrope',sans-serif;overflow-x:hidden}
+.fade-up{animation:fadeUp 1s ease-out forwards;opacity:0}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+.fade-up{transform:translateY(20px)}
+.delay-100{animation-delay:0.1s}
+.delay-200{animation-delay:0.2s}
+.delay-300{animation-delay:0.3s}
+.delay-400{animation-delay:0.4s}
+</style>
+</head>
+<body class="bg-[#080A0F] text-white">
+<div class="relative min-h-screen overflow-hidden">
+<div class="absolute right-0 inset-y-0 w-full lg:w-[68%]">
+<img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1600&q=85" class="w-full h-full object-cover object-center opacity-75" alt="">
+<div class="absolute inset-0 bg-gradient-to-r from-[#080A0F] via-[#080A0F]/95 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#080A0F] via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10">
+<header class="px-6 lg:px-16 py-6 flex items-center justify-between fade-up">
+<div class="text-xl font-semibold tracking-tight">Байкал Сервис</div>
+<nav class="hidden lg:flex items-center gap-8 text-sm text-white/80">
+<a href="#services" class="hover:text-white transition-all duration-500">Услуги</a>
+<a href="#about" class="hover:text-white transition-all duration-500">О компании</a>
+<a href="#contacts" class="hover:text-white transition-all duration-500">Контакты</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="tel:+73433440344" class="hidden md:block text-sm font-medium">+7 (343) 344-03-44</a>
+<a href="https://t.me/baikal_service_official" class="bg-white text-[#080A0F] px-6 py-2.5 rounded-full text-sm font-medium hover:bg-white/90 transition-all duration-500 hover:scale-105">Telegram</a>
+</div>
+</header>
+<main class="px-6 lg:px-16 pt-16 lg:pt-24 pb-32">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+<div>
+<div class="inline-flex items-center gap-2 bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-full px-4 py-2 text-xs mb-6 fade-up delay-100">
+<span class="text-amber-400">★ 4.6</span>
+<span class="text-white/50">•</span>
+<span class="text-white/80">Екатеринбург</span>
+</div>
+<h1 class="text-4xl md:text-6xl font-semibold tracking-[-0.03em] leading-[1.06] mb-6 fade-up delay-200">Грузоперевозки и переезды под ключ</h1>
+<p class="text-lg text-white/65 mb-8 leading-relaxed fade-up delay-300">Профессиональная логистика с заботой о вашем грузе. Работаем по договору с гарантией сохранности.</p>
+<div class="space-y-3 mb-10 fade-up delay-400">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div>
+<span class="text-white/80">Опытные грузчики и водители</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div>
+<span class="text-white/80">Современный автопарк</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div>
+<span class="text-white/80">Прозрачное ценообразование</span>
+</div>
+</div>
+<a href="#form" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-[#080A0F] rounded-full px-7 py-3.5 font-medium transition-all duration-500 hover:scale-105 hover:shadow-2xl fade-up delay-400">
+Рассчитать стоимость
+<span class="text-lg">↗</span>
+</a>
+</div>
+<div class="hidden lg:block fade-up delay-400">
+<div id="serviceCard" class="bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-2xl p-6 w-80 ml-auto transition-all duration-500 hover:bg-white/[0.08] hover:scale-105">
+<h3 class="text-xl font-semibold mb-2">Квартирный переезд</h3>
+<div class="text-3xl font-bold mb-4 text-amber-400">от 3 500 ₽</div>
+<div class="flex gap-2 mb-6">
+<span class="bg-white/10 px-3 py-1 rounded-full text-xs">Грузчики в подарок</span>
+<span class="bg-white/10 px-3 py-1 rounded-full text-xs">Упаковка</span>
+</div>
+<div class="flex items-center justify-between">
+<button onclick="prevService()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-500">←</button>
+<button onclick="nextService()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-500">→</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+<footer class="fixed bottom-0 left-0 right-0 z-20 bg-[#080A0F]/80 backdrop-blur-xl border-t border-white/5 px-6 py-3">
+<div class="max-w-7xl mx-auto text-center text-xs text-white/40">
+Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+</div>
+</footer>
+<script>
+const services=[
+{title:'Квартирный переезд',price:'от 3 500 ₽',tags:['Грузчики в подарок','Упаковка']},
+{title:'Офисный переезд',price:'от 5 000 ₽',tags:['Быстро','Аккуратно']},
+{title:'Перевозка мебели',price:'от 2 500 ₽',tags:['Бережно','Страховка']}
+];
+let currentIndex=0;
+function updateCard(){
+const card=document.getElementById('serviceCard');
+card.style.opacity='0';
+setTimeout(()=>{
+const service=services[currentIndex];
+card.querySelector('h3').textContent=service.title;
+card.querySelector('.text-3xl').textContent=service.price;
+const tagsContainer=card.querySelector('.flex.gap-2');
+tagsContainer.innerHTML=service.tags.map(tag=>`<span class="bg-white/10 px-3 py-1 rounded-full text-xs">${tag}</span>`).join('');
+card.style.opacity='1';
+},300);
+}
+function nextService(){
+currentIndex=(currentIndex+1)%services.length;
+updateCard();
+}
+function prevService(){
+currentIndex=(currentIndex-1+services.length)%services.length;
+updateCard();
+}
+</script>
+</body>
+</html>
