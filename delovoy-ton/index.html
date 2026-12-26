@@ -3,174 +3,167 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delovoy-ton — Премиальный детейлинг в Екатеринбурге</title>
+<title>Delovoy-ton — Детейлинг центр в Екатеринбурге</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
 .font-manrope { font-family: 'Manrope', sans-serif; }
-.radial-glow { background: radial-gradient(circle at 50% 40%, rgba(59, 130, 246, 0.15), transparent 60%); }
-.glass { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-.fade-in { animation: fadeIn 1.2s ease-out forwards; opacity: 0; }
-@keyframes fadeIn { to { opacity: 1; } }
+.radial-glow { background: radial-gradient(ellipse 80% 50% at 50% 40%, rgba(59, 130, 246, 0.15), transparent); }
+.glass-card { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.animate-fade-in { animation: fadeIn 1.2s ease-out forwards; opacity: 0; }
+.animate-fade-in-delay { animation: fadeIn 1.2s ease-out 0.3s forwards; opacity: 0; }
+.animate-fade-in-delay-2 { animation: fadeIn 1.2s ease-out 0.6s forwards; opacity: 0; }
+@keyframes fadeIn { to { opacity: 1; transform: translateY(0); } from { transform: translateY(20px); } }
 .btn-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
 .btn-hover:hover { transform: translateY(-2px); box-shadow: 0 20px 40px rgba(59, 130, 246, 0.4); }
-.floating { transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+.floating-card { transition: transform 0.3s ease-out; will-change: transform; }
+.pulse-dot { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
 </style>
 </head>
 <body class="bg-[#0A0C10] text-white">
-
 <div class="relative min-h-screen overflow-hidden">
-<div class="absolute inset-0 radial-glow"></div>
-<div class="absolute top-0 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
-<div class="absolute bottom-0 right-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
-
-<div class="relative z-10 container mx-auto px-6 lg:px-12">
-
-<header class="pt-6 pb-4 fade-in">
-<div class="flex items-center justify-between flex-wrap gap-4">
+<div class="radial-glow absolute inset-0 pointer-events-none"></div>
+<div class="relative z-10 max-w-[1400px] mx-auto px-6 lg:px-12">
+<header class="flex items-center justify-between py-6 animate-fade-in">
 <div class="flex items-center gap-3">
-<div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center font-manrope font-bold text-xl">D</div>
-<span class="font-manrope font-bold text-2xl tracking-tight">Delovoy-ton</span>
+<div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center font-manrope font-bold text-sm">DT</div>
+<span class="font-manrope font-bold text-xl tracking-tight">Delovoy-ton</span>
 </div>
-<div class="flex items-center gap-6 flex-wrap">
-<a href="tel:+79122842695" class="text-lg font-semibold hover:text-blue-400 transition hidden md:block">+7 (912) 284-26-95</a>
-<a href="https://t.me/mapsyandex" target="_blank" class="px-5 py-2.5 bg-white/10 hover:bg-white/20 rounded-full font-medium transition flex items-center gap-2 glass border border-white/15">
-<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-1.969 9.3-2.098 9.98-.055.29-.163.387-.267.397-.22.02-.365-.145-.566-.285-.314-.219-4.918-3.152-5.26-3.42-.09-.07-.19-.21-.01-.38.41-.39 4.45-4.08 4.56-4.19.14-.14.09-.22-.06-.11-1.75 1.31-5.42 3.63-5.95 3.98-.17.11-.33.17-.56.11-.58-.16-1.27-.36-1.85-.54-.71-.22-.71-.71.01-.93 5.52-2.14 9.09-3.55 10.72-4.24.68-.29 1.51-.64 1.51.21z"/></svg>
+<div class="hidden md:flex items-center gap-8">
+<a href="tel:+79122842695" class="text-sm font-medium hover:text-blue-400 transition">+7 (912) 284-26-95</a>
+<a href="https://t.me/mapsyandex" target="_blank" class="flex items-center gap-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full text-sm font-medium transition">
+<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-1.969 9.776-2.336 12.26-.155 1.052-.462 1.405-.759 1.44-.645.059-1.134-.426-1.759-.835-1.168-.766-1.826-1.243-2.958-1.989-1.308-.862-.46-1.336.286-2.11.195-.203 3.572-3.273 3.635-3.551.008-.035.016-.165-.061-.234-.077-.07-.19-.046-.272-.027-.116.027-1.963 1.247-5.542 3.663-.525.36-.999.536-1.422.526-.468-.011-1.368-.265-2.038-.483-.822-.267-1.475-.409-1.418-.862.03-.236.356-.477.979-.723 3.843-1.676 6.405-2.78 7.686-3.313 3.659-1.52 4.42-1.784 4.916-1.792.109-.002.353.025.511.153.133.108.17.253.187.355.018.102.04.335.023.517z"/></svg>
 Telegram
 </a>
 </div>
-</div>
 </header>
-
-<main class="grid lg:grid-cols-2 gap-12 items-center py-16 lg:py-24">
-
-<div class="space-y-8 fade-in" style="animation-delay: 0.2s;">
-<div class="inline-block px-4 py-2 bg-blue-500/20 border border-blue-500/30 rounded-full text-blue-300 text-sm font-medium mb-4">
-Екатеринбург • Премиальный сервис
+<main class="grid lg:grid-cols-2 gap-12 items-center py-12 lg:py-20">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/10 border border-blue-500/20 rounded-full text-blue-400 text-sm font-medium animate-fade-in">
+<span class="w-2 h-2 bg-blue-400 rounded-full pulse-dot"></span>
+Екатеринбург
 </div>
-
-<h1 class="font-manrope font-bold text-5xl lg:text-7xl leading-[1.1] tracking-tight">
-Детейлинг<br/>
-<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-600">мирового уровня</span>
+<h1 class="font-manrope font-bold text-5xl lg:text-7xl leading-[1.1] tracking-tight animate-fade-in-delay">
+Профессиональный детейлинг вашего автомобиля
 </h1>
-
-<p class="text-xl text-gray-300 leading-relaxed max-w-xl">
-Профессиональная защита и уход за вашим автомобилем. Керамика, полировка, химчистка — технологии, которые продлевают жизнь покрытия.
+<p class="text-lg text-gray-400 leading-relaxed max-w-xl animate-fade-in-delay">
+Комплексная защита, полировка и химчистка премиум-класса. Вернём первозданный блеск и сохраним ценность вашего авто.
 </p>
-
-<div class="space-y-4">
+<div class="space-y-4 animate-fade-in-delay-2">
 <div class="flex items-start gap-3">
-<div class="w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0 mt-1">
-<svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-</div>
+<svg class="w-6 h-6 text-blue-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
 <div>
-<p class="font-semibold text-lg">Сертифицированные материалы</p>
-<p class="text-gray-400 text-sm">Работаем только с проверенными брендами</p>
+<div class="font-semibold text-white">Сертифицированные мастера</div>
+<div class="text-sm text-gray-400">Опыт работы с премиум-марками</div>
 </div>
 </div>
 <div class="flex items-start gap-3">
-<div class="w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0 mt-1">
-<svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-</div>
+<svg class="w-6 h-6 text-blue-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
 <div>
-<p class="font-semibold text-lg">Гарантия результата</p>
-<p class="text-gray-400 text-sm">Документированное качество каждой услуги</p>
+<div class="font-semibold text-white">Премиальная химия</div>
+<div class="text-sm text-gray-400">Только проверенные бренды</div>
 </div>
 </div>
 <div class="flex items-start gap-3">
-<div class="w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center flex-shrink-0 mt-1">
-<svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-</div>
+<svg class="w-6 h-6 text-blue-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
 <div>
-<p class="font-semibold text-lg">Опыт и экспертиза</p>
-<p class="text-gray-400 text-sm">Команда мастеров с подтверждённой квалификацией</p>
+<div class="font-semibold text-white">Гарантия результата</div>
+<div class="text-sm text-gray-400">Контроль качества на каждом этапе</div>
 </div>
 </div>
 </div>
-
-<div class="flex items-center gap-4 flex-wrap pt-4">
-<button class="btn-hover px-8 py-4 bg-blue-500 hover:bg-blue-600 rounded-2xl font-semibold text-lg flex items-center gap-2 group">
+<div class="flex flex-col sm:flex-row items-start gap-4 animate-fade-in-delay-2">
+<button class="btn-hover px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-xl font-semibold text-lg flex items-center gap-2 group">
 Записаться на детейлинг
-<svg class="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+<svg class="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
 </button>
-<div class="flex items-center gap-3 px-6 py-4 bg-white/5 rounded-2xl border border-white/10">
+<div class="flex items-center gap-3 px-4 py-3 bg-white/5 border border-white/10 rounded-xl">
 <div class="flex -space-x-2">
 <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 border-2 border-[#0A0C10]"></div>
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 border-2 border-[#0A0C10]"></div>
 <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-400 to-purple-600 border-2 border-[#0A0C10]"></div>
+<div class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 border-2 border-[#0A0C10]"></div>
 </div>
 <div>
 <div class="flex items-center gap-1">
-<svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-<span class="font-bold">4.3</span>
+<svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+<span class="font-bold text-white">4.3</span>
 </div>
-<p class="text-xs text-gray-400">6 отзывов</p>
-</div>
-</div>
+<div class="text-xs text-gray-400">6 отзывов</div>
 </div>
 </div>
-
-<div class="relative fade-in" style="animation-delay: 0.4s;">
-<div class="floating" id="card1">
-<div class="glass bg-white/10 border border-white/15 rounded-3xl p-8 shadow-2xl">
-<div class="flex items-start justify-between mb-6">
+</div>
+</div>
+<div class="relative lg:block hidden">
+<div id="floatingCard" class="floating-card glass-card bg-white/10 border border-white/15 rounded-2xl p-6 max-w-md ml-auto shadow-2xl animate-fade-in-delay-2">
+<div class="flex items-start justify-between mb-4">
 <div>
-<div class="inline-block px-3 py-1 bg-amber-500/20 border border-amber-500/30 rounded-full text-amber-300 text-xs font-semibold mb-3">
-ХИТ СЕЗОНА
-</div>
-<h3 class="font-manrope font-bold text-2xl mb-2">Керамическое покрытие</h3>
-<p class="text-gray-300 text-sm">Защита на 3 года</p>
-</div>
-<div class="text-right">
-<p class="text-sm text-gray-400 line-through">от 45 000 ₽</p>
-<p class="font-manrope font-bold text-3xl text-blue-400">от 35 000 ₽</p>
+<div class="inline-block px-3 py-1 bg-blue-500/20 border border-blue-500/30 rounded-full text-blue-300 text-xs font-semibold mb-3">ХИТ ПРОДАЖ</div>
+<h3 class="font-manrope font-bold text-2xl mb-2">Комплексная защита</h3>
+<p class="text-sm text-gray-400">Керамическое покрытие + полировка</p>
 </div>
 </div>
-
-<div class="grid grid-cols-2 gap-3 mb-6">
-<div class="px-4 py-3 bg-white/5 rounded-xl border border-white/10">
-<p class="text-xs text-gray-400 mb-1">Гидрофобность</p>
-<p class="font-semibold">120°</p>
+<div class="grid grid-cols-3 gap-3 mb-6">
+<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
+<div class="text-xs text-gray-400 mb-1">Защита</div>
+<div class="font-bold text-sm">2 года</div>
 </div>
-<div class="px-4 py-3 bg-white/5 rounded-xl border border-white/10">
-<p class="text-xs text-gray-400 mb-1">Твёрдость</p>
-<p class="font-semibold">9H</p>
+<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
+<div class="text-xs text-gray-400 mb-1">Срок</div>
+<div class="font-bold text-sm">3-5 дней</div>
 </div>
-<div class="px-4 py-3 bg-white/5 rounded-xl border border-white/10">
-<p class="text-xs text-gray-400 mb-1">Блеск</p>
-<p class="font-semibold">+95%</p>
-</div>
-<div class="px-4 py-3 bg-white/5 rounded-xl border border-white/10">
-<p class="text-xs text-gray-400 mb-1">Гарантия</p>
-<p class="font-semibold">3 года</p>
+<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
+<div class="text-xs text-gray-400 mb-1">Гарантия</div>
+<div class="font-bold text-sm">100%</div>
 </div>
 </div>
-
-<div class="space-y-2 mb-6">
-<div class="flex items-center gap-2 text-sm">
-<svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-<span class="text-gray-300">Защита от царапин и сколов</span>
+<div class="flex items-end justify-between">
+<div>
+<div class="text-sm text-gray-400 mb-1">Цена от</div>
+<div class="font-manrope font-bold text-3xl">45 000 ₽</div>
 </div>
-<div class="flex items-center gap-2 text-sm">
-<svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-<span class="text-gray-300">УФ-защита лакокрасочного покрытия</span>
-</div>
-<div class="flex items-center gap-2 text-sm">
-<svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-<span class="text-gray-300">Легкая мойка без разводов</span>
-</div>
-</div>
-
-<button class="w-full px-6 py-3.5 bg-white text-[#0A0C10] hover:bg-gray-100 rounded-xl font-semibold transition flex items-center justify-center gap-2 group">
-Узнать подробнее
-<svg class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+<button class="px-5 py-3 bg-white text-[#0A0C10] rounded-lg font-semibold text-sm hover:bg-gray-100 transition flex items-center gap-2">
+Узнать больше
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
 </button>
 </div>
+<div class="absolute -top-3 -right-3 w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full blur-3xl opacity-50"></div>
+<div class="absolute -bottom-3 -left-3 w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full blur-2xl opacity-40"></div>
 </div>
-
-<div class="absolute -bottom-6 -left-6 floating" id="card2">
-<div class="glass bg-gradient-to-br from-
+</div>
+</main>
+</div>
+<footer class="absolute bottom-6 left-0 right-0 z-20">
+<div class="max-w-[1400px] mx-auto px-6 lg:px-12">
+<div class="text-xs text-gray-500 leading-relaxed">
+Интерактивный концепт для компании Delovoy-ton • Дизайн и разработка: <a href="https://kostinyuk.netlify.app" target="_blank" class="text-gray-400 hover:text-white transition underline decoration-dotted">Валерия Костинюк</a> (kostinyuk.netlify.app)
+</div>
+</div>
+</footer>
+</div>
+<script>
+const floatingCard = document.getElementById('floatingCard');
+let mouseX = 0;
+let mouseY = 0;
+let cardX = 0;
+let cardY = 0;
+document.addEventListener('mousemove', (e) => {
+mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+});
+function animate() {
+cardX += (mouseX * 20 - cardX) * 0.1;
+cardY += (mouseY * 20 - cardY) * 0.1;
+if (floatingCard) {
+floatingCard.style.transform = `translate(${cardX}px, ${cardY}px) rotateX(${-mouseY * 5}deg) rotateY(${mouseX * 5}deg)`;
+}
+requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
