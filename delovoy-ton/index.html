@@ -1,169 +1,197 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delovoy-ton — Детейлинг центр в Екатеринбурге</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
-.font-manrope { font-family: 'Manrope', sans-serif; }
-.radial-glow { background: radial-gradient(ellipse 80% 50% at 50% 40%, rgba(59, 130, 246, 0.15), transparent); }
-.glass-card { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-.animate-fade-in { animation: fadeIn 1.2s ease-out forwards; opacity: 0; }
-.animate-fade-in-delay { animation: fadeIn 1.2s ease-out 0.3s forwards; opacity: 0; }
-.animate-fade-in-delay-2 { animation: fadeIn 1.2s ease-out 0.6s forwards; opacity: 0; }
-@keyframes fadeIn { to { opacity: 1; transform: translateY(0); } from { transform: translateY(20px); } }
-.btn-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
-.btn-hover:hover { transform: translateY(-2px); box-shadow: 0 20px 40px rgba(59, 130, 246, 0.4); }
-.floating-card { transition: transform 0.3s ease-out; will-change: transform; }
-.pulse-dot { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
-@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delovoy-ton — Премиальный детейлинг центр в Екатеринбурге</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Manrope', sans-serif;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1.2s ease forwards;
+        }
+        .fade-in-delay-1 { animation-delay: 0.2s; }
+        .fade-in-delay-2 { animation-delay: 0.4s; }
+        .fade-in-delay-3 { animation-delay: 0.6s; }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .floating-card {
+            transition: transform 0.1s ease-out;
+        }
+    </style>
 </head>
-<body class="bg-[#0A0C10] text-white">
-<div class="relative min-h-screen overflow-hidden">
-<div class="radial-glow absolute inset-0 pointer-events-none"></div>
-<div class="relative z-10 max-w-[1400px] mx-auto px-6 lg:px-12">
-<header class="flex items-center justify-between py-6 animate-fade-in">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center font-manrope font-bold text-sm">DT</div>
-<span class="font-manrope font-bold text-xl tracking-tight">Delovoy-ton</span>
-</div>
-<div class="hidden md:flex items-center gap-8">
-<a href="tel:+79122842695" class="text-sm font-medium hover:text-blue-400 transition">+7 (912) 284-26-95</a>
-<a href="https://t.me/mapsyandex" target="_blank" class="flex items-center gap-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full text-sm font-medium transition">
-<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-1.969 9.776-2.336 12.26-.155 1.052-.462 1.405-.759 1.44-.645.059-1.134-.426-1.759-.835-1.168-.766-1.826-1.243-2.958-1.989-1.308-.862-.46-1.336.286-2.11.195-.203 3.572-3.273 3.635-3.551.008-.035.016-.165-.061-.234-.077-.07-.19-.046-.272-.027-.116.027-1.963 1.247-5.542 3.663-.525.36-.999.536-1.422.526-.468-.011-1.368-.265-2.038-.483-.822-.267-1.475-.409-1.418-.862.03-.236.356-.477.979-.723 3.843-1.676 6.405-2.78 7.686-3.313 3.659-1.52 4.42-1.784 4.916-1.792.109-.002.353.025.511.153.133.108.17.253.187.355.018.102.04.335.023.517z"/></svg>
-Telegram
-</a>
-</div>
-</header>
-<main class="grid lg:grid-cols-2 gap-12 items-center py-12 lg:py-20">
-<div class="space-y-8">
-<div class="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/10 border border-blue-500/20 rounded-full text-blue-400 text-sm font-medium animate-fade-in">
-<span class="w-2 h-2 bg-blue-400 rounded-full pulse-dot"></span>
-Екатеринбург
-</div>
-<h1 class="font-manrope font-bold text-5xl lg:text-7xl leading-[1.1] tracking-tight animate-fade-in-delay">
-Профессиональный детейлинг вашего автомобиля
-</h1>
-<p class="text-lg text-gray-400 leading-relaxed max-w-xl animate-fade-in-delay">
-Комплексная защита, полировка и химчистка премиум-класса. Вернём первозданный блеск и сохраним ценность вашего авто.
-</p>
-<div class="space-y-4 animate-fade-in-delay-2">
-<div class="flex items-start gap-3">
-<svg class="w-6 h-6 text-blue-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-<div>
-<div class="font-semibold text-white">Сертифицированные мастера</div>
-<div class="text-sm text-gray-400">Опыт работы с премиум-марками</div>
-</div>
-</div>
-<div class="flex items-start gap-3">
-<svg class="w-6 h-6 text-blue-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-<div>
-<div class="font-semibold text-white">Премиальная химия</div>
-<div class="text-sm text-gray-400">Только проверенные бренды</div>
-</div>
-</div>
-<div class="flex items-start gap-3">
-<svg class="w-6 h-6 text-blue-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-<div>
-<div class="font-semibold text-white">Гарантия результата</div>
-<div class="text-sm text-gray-400">Контроль качества на каждом этапе</div>
-</div>
-</div>
-</div>
-<div class="flex flex-col sm:flex-row items-start gap-4 animate-fade-in-delay-2">
-<button class="btn-hover px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-xl font-semibold text-lg flex items-center gap-2 group">
-Записаться на детейлинг
-<svg class="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-</button>
-<div class="flex items-center gap-3 px-4 py-3 bg-white/5 border border-white/10 rounded-xl">
-<div class="flex -space-x-2">
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 border-2 border-[#0A0C10]"></div>
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-400 to-purple-600 border-2 border-[#0A0C10]"></div>
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 border-2 border-[#0A0C10]"></div>
-</div>
-<div>
-<div class="flex items-center gap-1">
-<svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-<span class="font-bold text-white">4.3</span>
-</div>
-<div class="text-xs text-gray-400">6 отзывов</div>
-</div>
-</div>
-</div>
-</div>
-<div class="relative lg:block hidden">
-<div id="floatingCard" class="floating-card glass-card bg-white/10 border border-white/15 rounded-2xl p-6 max-w-md ml-auto shadow-2xl animate-fade-in-delay-2">
-<div class="flex items-start justify-between mb-4">
-<div>
-<div class="inline-block px-3 py-1 bg-blue-500/20 border border-blue-500/30 rounded-full text-blue-300 text-xs font-semibold mb-3">ХИТ ПРОДАЖ</div>
-<h3 class="font-manrope font-bold text-2xl mb-2">Комплексная защита</h3>
-<p class="text-sm text-gray-400">Керамическое покрытие + полировка</p>
-</div>
-</div>
-<div class="grid grid-cols-3 gap-3 mb-6">
-<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
-<div class="text-xs text-gray-400 mb-1">Защита</div>
-<div class="font-bold text-sm">2 года</div>
-</div>
-<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
-<div class="text-xs text-gray-400 mb-1">Срок</div>
-<div class="font-bold text-sm">3-5 дней</div>
-</div>
-<div class="bg-white/5 border border-white/10 rounded-lg p-3 text-center">
-<div class="text-xs text-gray-400 mb-1">Гарантия</div>
-<div class="font-bold text-sm">100%</div>
-</div>
-</div>
-<div class="flex items-end justify-between">
-<div>
-<div class="text-sm text-gray-400 mb-1">Цена от</div>
-<div class="font-manrope font-bold text-3xl">45 000 ₽</div>
-</div>
-<button class="px-5 py-3 bg-white text-[#0A0C10] rounded-lg font-semibold text-sm hover:bg-gray-100 transition flex items-center gap-2">
-Узнать больше
-<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-</button>
-</div>
-<div class="absolute -top-3 -right-3 w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full blur-3xl opacity-50"></div>
-<div class="absolute -bottom-3 -left-3 w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full blur-2xl opacity-40"></div>
-</div>
-</div>
-</main>
-</div>
-<footer class="absolute bottom-6 left-0 right-0 z-20">
-<div class="max-w-[1400px] mx-auto px-6 lg:px-12">
-<div class="text-xs text-gray-500 leading-relaxed">
-Интерактивный концепт для компании Delovoy-ton • Дизайн и разработка: <a href="https://kostinyuk.netlify.app" target="_blank" class="text-gray-400 hover:text-white transition underline decoration-dotted">Валерия Костинюк</a> (kostinyuk.netlify.app)
-</div>
-</div>
-</footer>
-</div>
-<script>
-const floatingCard = document.getElementById('floatingCard');
-let mouseX = 0;
-let mouseY = 0;
-let cardX = 0;
-let cardY = 0;
-document.addEventListener('mousemove', (e) => {
-mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
-mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
-});
-function animate() {
-cardX += (mouseX * 20 - cardX) * 0.1;
-cardY += (mouseY * 20 - cardY) * 0.1;
-if (floatingCard) {
-floatingCard.style.transform = `translate(${cardX}px, ${cardY}px) rotateX(${-mouseY * 5}deg) rotateY(${mouseX * 5}deg)`;
-}
-requestAnimationFrame(animate);
-}
-animate();
-</script>
+<body class="bg-[#07090D] text-white overflow-x-hidden">
+    <div class="relative min-h-screen overflow-hidden">
+        <img src="https://images.pexels.com/photos/3752169/pexels-photo-3752169.jpeg?auto=compress&cs=tinysrgb&w=1920" class="absolute inset-0 w-full h-full object-cover object-center opacity-65" alt="Премиальный автомобиль">
+        <div class="absolute inset-0 bg-gradient-to-r from-[#07090D] via-[#07090D]/95 to-transparent"></div>
+        
+        <div class="relative z-10">
+            <header class="container mx-auto px-6 pt-6">
+                <nav class="flex items-center justify-between backdrop-blur-md bg-white/5 border border-white/10 rounded-full px-6 py-4">
+                    <div class="text-xl font-semibold tracking-tight">Delovoy-ton</div>
+                    <div class="hidden md:flex items-center gap-8 text-sm">
+                        <a href="#services" class="hover:text-blue-400 transition">Услуги</a>
+                        <a href="#portfolio" class="hover:text-blue-400 transition">Портфолио</a>
+                        <a href="#contacts" class="hover:text-blue-400 transition">Контакты</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <a href="tel:+79122842695" class="hidden md:block text-sm font-medium">+7 (912) 284-26-95</a>
+                        <a href="https://t.me/mapsyandex" target="_blank" class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center hover:bg-white/20 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-1.969 9.3-2.098 9.98-.055.29-.163.386-.267.395-.22.02-.365-.145-.566-.284-.314-.218-4.912-3.14-5.278-3.415-.1-.075-.19-.22.014-.39.465-.39 4.26-3.9 4.488-4.115.1-.095.056-.15-.056-.095-.426.21-5.29 3.345-5.65 3.57-.22.137-.42.204-.615.19-.43-.03-1.254-.16-1.868-.292-.753-.162-1.35-.248-1.297-.525.027-.143.325-.29.892-.438 3.48-1.51 5.82-2.505 7.02-2.985 3.338-1.44 4.03-1.69 4.485-1.698.1-.002.323.023.468.14.122.098.156.23.172.323.016.094.036.308.02.475z"/></svg>
+                        </a>
+                        <button class="bg-white text-[#07090D] px-6 py-2.5 rounded-full text-sm font-medium hover:bg-gray-100 transition">Заказать звонок</button>
+                    </div>
+                </nav>
+            </header>
+
+            <main class="container mx-auto px-6 mt-20 md:mt-32">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-8">
+                        <div class="space-y-6 fade-in">
+                            <h1 class="text-5xl md:text-6xl font-semibold tracking-tight leading-[1.08]">
+                                Премиальный детейлинг вашего автомобиля
+                            </h1>
+                            <p class="text-lg text-gray-300 leading-relaxed max-w-xl">
+                                Профессиональная защита и уход за автомобилем в Екатеринбурге. Керамика, полировка, химчистка на уровне мировых стандартов.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap gap-4 fade-in fade-in-delay-1">
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-medium text-lg transition shadow-lg shadow-blue-600/30">
+                                Рассчитать стоимость
+                            </button>
+                            <div class="backdrop-blur-xl bg-white/[0.07] border border-white/15 rounded-full px-6 py-4 flex items-center gap-4">
+                                <div class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    <span class="font-semibold">4.3</span>
+                                </div>
+                                <div class="w-px h-6 bg-white/20"></div>
+                                <span class="text-sm text-gray-300">6 отзывов</span>
+                            </div>
+                        </div>
+
+                        <div class="backdrop-blur-xl bg-white/[0.07] border border-white/15 rounded-2xl p-6 max-w-2xl fade-in fade-in-delay-2">
+                            <div class="flex items-center justify-between">
+                                <div class="flex-1">
+                                    <p id="utp-text" class="text-base font-medium leading-relaxed">Высокий рейтинг 4.3 на основе 6 оценок в Екатеринбурге</p>
+                                </div>
+                                <div class="flex gap-2 ml-4">
+                                    <button id="prev-slide" class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center hover:bg-white/20 transition">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                                    </button>
+                                    <button id="next-slide" class="w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center hover:bg-white/20 transition">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center md:justify-end fade-in fade-in-delay-3">
+                        <div id="floating-card" class="floating-card backdrop-blur-xl bg-white/[0.07] border border-white/15 rounded-2xl p-6 w-80 shadow-2xl">
+                            <div class="space-y-4">
+                                <div class="flex items-start justify-between">
+                                    <h3 id="service-title" class="text-2xl font-semibold leading-tight">Керамическое покрытие</h3>
+                                    <span class="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full">ХИТ</span>
+                                </div>
+                                <div class="text-4xl font-bold" id="service-price">от 25 000 ₽</div>
+                                <p id="service-description" class="text-sm text-gray-300 leading-relaxed">Долговременная защита кузова на 2-3 года. Гидрофобный эффект и глубокий блеск.</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs bg-white/10 px-3 py-1.5 rounded-full border border-white/20">Защита 2-3 года</span>
+                                    <span class="text-xs bg-white/10 px-3 py-1.5 rounded-full border border-white/20">Гидрофобность</span>
+                                </div>
+                                <a href="#details" class="inline-flex items-center gap-2 text-sm font-medium text-blue-400 hover:text-blue-300 transition mt-2">
+                                    Подробнее
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="absolute bottom-6 left-0 right-0">
+                <div class="container mx-auto px-6">
+                    <p class="text-xs text-gray-500 text-center">
+                        Интерактивный концепт создан специально для компании Delovoy-ton • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        const services = [
+            {
+                title: 'Керамическое покрытие',
+                price: 'от 25 000 ₽',
+                description: 'Долговременная защита кузова на 2-3 года. Гидрофобный эффект и глубокий блеск.',
+                utp: 'Высокий рейтинг 4.3 на основе 6 оценок в Екатеринбурге'
+            },
+            {
+                title: 'Полировка кузова',
+                price: 'от 15 000 ₽',
+                description: 'Устранение царапин, восстановление блеска и глубины цвета вашего автомобиля.',
+                utp: 'Используем профессиональное оборудование и материалы премиум-класса'
+            },
+            {
+                title: 'Комплексная химчистка',
+                price: 'от 8 000 ₽',
+                description: 'Глубокая очистка салона с применением профессиональной химии и оборудования.',
+                utp: 'Удаляем любые загрязнения и неприятные запахи из салона автомобиля'
+            }
+        ];
+
+        let currentIndex = 0;
+
+        function updateService(index) {
+            const service = services[index];
+            document.getElementById('service-title').textContent = service.title;
+            document.getElementById('service-price').textContent = service.price;
+            document.getElementById('service-description').textContent = service.description;
+            document.getElementById('utp-text').textContent = service.utp;
+        }
+
+        document.getElementById('prev-slide').addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + services.length) % services.length;
+            updateService(currentIndex);
+        });
+
+        document.getElementById('next-slide').addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % services.length;
+            updateService(currentIndex);
+        });
+
+        const card = document.getElementById('floating-card');
+        
+        document.addEventListener('mousemove', (e) => {
+            const { clientX, clientY } = e;
+            const { innerWidth, innerHeight } = window;
+            
+            const xPercent = (clientX / innerWidth - 0.5) * 2;
+            const yPercent = (clientY / innerHeight - 0.5) * 2;
+            
+            const rotateY = xPercent * 15;
+            const rotateX = -yPercent * 15;
+            const translateZ = 20;
+            
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(${translateZ}px)`;
+        });
+
+        document.addEventListener('mouseleave', () => {
+            card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)';
+        });
+    </script>
 </body>
 </html>
