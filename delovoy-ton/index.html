@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delovoy-ton — Детейлинг премиум-класса в Екатеринбурге</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #F6F4EF; overflow-x: hidden; }
+.playfair { font-family: 'Playfair Display', serif; }
+.hero-section { min-height: 100vh; position: relative; }
+.fade-in { opacity: 0; transform: translateY(20px); animation: fadeInUp 0.8s ease forwards; }
+.fade-in-delay-1 { animation-delay: 0.2s; }
+.fade-in-delay-2 { animation-delay: 0.4s; }
+.fade-in-delay-3 { animation-delay: 0.6s; }
+.fade-in-delay-4 { animation-delay: 0.8s; }
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+.magnetic-btn {
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.magnetic-btn:hover {
+  transform: scale(1.05);
+}
+.service-card {
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  cursor: pointer;
+  transform-style: preserve-3d;
+}
+.service-card.active {
+  background: #2D2D2D;
+  color: #F6F4EF;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+.parallax-layer {
+  transition: transform 0.3s ease-out;
+}
+.rating-star {
+  color: #D4A574;
+}
+</style>
+</head>
+<body>
+
+<div class="hero-section relative">
+  
+  <header class="fixed top-0 left-0 right-0 z-50 px-6 md:px-12 py-6 flex items-center justify-between fade-in" style="background: rgba(246, 244, 239, 0.95); backdrop-filter: blur(10px);">
+    <div class="text-2xl md:text-3xl font-bold playfair tracking-tight" style="color: #2D2D2D;">Delovoy-ton</div>
+    <div class="flex items-center gap-4 md:gap-8">
+      <a href="tel:+79122842695" class="hidden md:block text-sm md:text-base font-medium" style="color: #2D2D2D;">+7 (912) 284-26-95</a>
+      <a href="https://t.me/mapsyandex" target="_blank" class="px-4 md:px-6 py-2 md:py-3 rounded-full text-sm md:text-base font-medium magnetic-btn" style="background: #2D2D2D; color: #F6F4EF;">Telegram ↗</a>
+    </div>
+  </header>
+
+  <main class="pt-32 md:pt-40 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+    
+    <div class="grid md:grid-cols-2 gap-12 md:gap-20 items-center mb-16 md:mb-24">
+      
+      <div class="parallax-layer">
+        <div class="mb-6 fade-in flex items-center gap-3">
+          <div class="flex items-center gap-1">
+            <span class="rating-star text-xl">★</span>
+            <span class="rating-star text-xl">★</span>
+            <span class="rating-star text-xl">★</span>
+            <span class="rating-star text-xl">★</span>
+            <span class="rating-star text-xl">☆</span>
+          </div>
+          <span class="text-sm font-medium" style="color: #6B6B6B;">4.3 — 6 отзывов</span>
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold leading-none mb-6 fade-in fade-in-delay-1" style="color: #2D2D2D;">
+          Детейлинг<br/>
+          <span class="playfair italic" style="color: #D4A574;">премиум</span><br/>
+          класса
+        </h1>
+        
+        <p class="text-lg md:text-xl mb-8 fade-in fade-in-delay-2" style="color: #6B6B6B; line-height: 1.6;">
+          Профессиональная защита и уход за вашим автомобилем в Екатеринбурге
+        </p>
+
+        <div class="space-y-4 mb-10 fade-in fade-in-delay-3">
+          <div class="flex items-start gap-3">
+            <div class="w-1.5 h-1.5 rounded-full mt-2.5" style="background: #D4A574;"></div>
+            <p class="text-base md:text-lg" style="color: #2D2D2D;">Керамические покрытия с гарантией до 5 лет</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-1.5 h-1.5 rounded-full mt-2.5" style="background: #D4A574;"></div>
+            <p class="text-base md:text-lg" style="color: #2D2D2D;">Полировка и восстановление ЛКП</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-1.5 h-1.5 rounded-full mt-2.5" style="background: #D4A574;"></div>
+            <p class="text-base md:text-lg" style="color: #2D2D2D;">Химчистка салона с немецкой химией</p>
+          </div>
+        </div>
+
+        <button class="px-10 py-5 rounded-full text-lg font-semibold magnetic-btn fade-in fade-in-delay-4 cta-button" style="background: #2D2D2D; color: #F6F4EF; box-shadow: 0 10px 40px rgba(45,45,45,0.2);">
+          Записаться на детейлинг ↗
+        </button>
+      </div>
+
+      <div class="parallax-layer-2">
+        <div class="fade-in fade-in-delay-2">
+          <div class="mb-4 text-sm font-medium tracking-wide" style="color: #6B6B6B;">ВЫБЕРИТЕ УСЛУГУ</div>
+          
+          <div class="space-y-4" id="service-selector">
+            <div class="service-card active p-6 md:p-8 rounded-3xl border-2" style="border-color: #E0DED8;" data-service="ceramic">
+              <div class="flex items-start justify-between mb-3">
+                <h3 class="text-xl md:text-2xl font-bold playfair">Керамика</h3>
+                <div class="w-6 h-6 rounded-full border-2 flex items-center justify-center" style="border-color: currentColor;">
+                  <div class="w-3 h-3 rounded-full service-indicator" style="background: #F6F4EF;"></div>
+                </div>
+              </div>
+              <p class="text-sm md:text-base mb-4 opacity-80">Нанокерамическое покрытие 9H с защитой от сколов и царапин</p>
+              <div class="text-2xl md:text-3xl font-bold playfair">от 25 000 ₽</div>
+            </div>
+
+            <div class="service-card p-6 md:p-8 rounded-3xl border-2" style="border-color: #E0DED8; background: transparent; color: #2D2D2D;" data-service="polish">
+              <div class="flex items-start justify-between mb-3">
+                <h3 class="text-xl md:text-2xl font-bold playfair">Полировка</h3>
+                <div class="w-6 h-6 rounded-full border-2" style="border-color: #2D2D2D;">
+                  <div class="w-3 h-3 rounded-full service-indicator" style="background: transparent;"></div>
+                </div>
+              </div>
+              <p class="text-sm md:text-base mb-4" style="color: #6B6B6B;">Трёхэтапная полировка с восстановлением глубины цвета</p>
+              <div class="text-2xl md:text-3xl font-bold playfair">от 18 000 ₽</div>
+            </div>
+
+            <div class="service-card p-6 md:p-8 rounded-3xl border-2" style="border-color: #E0DED8; background: transparent; color: #2D2D2D;" data-service="cleaning">
+              <div class="flex items-start justify-between mb-3">
+                <h3 class="text-xl md:text-2xl font-bold playfair">Химчистка</h3>
+                <div class="w-6 h-6 rounded-full border-2" style="border-color: #2D2D2D;">
+                  <div class="w-3 h-3 rounded-full service-indicator" style="background: transparent;"></div>
+                </div>
+              </div>
+              <p class="text-sm md:text-base mb-4" style="color: #6B6B6B;">Глубокая очистка салона с антибактериальной обработкой</p>
+              <div class="text-2xl md:text-3xl font-bold playfair">от 12 000 ₽</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="fixed bottom-0 left-0 right-0 px-6 py-4 text-center text-xs md:text-sm" style="background: rgba(45, 45, 45, 0.95); color: #F6F4EF; backdrop-filter: blur(10px);">
+    <p class="opacity-80">Интерактивный концепт создан специально для компании • Дизайн и разработка: <a href="https://kostinyuk.netlify.app" target="_blank" class="font-medium hover:opacity-100 transition-opacity" style="color: #D4A574;">Валерия Костинюк</a> (kostinyuk.netlify.app)</p>
+  </footer>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  
+  const serviceCards = document.querySelectorAll('.service-card');
+  serviceCards.forEach(card => {
+    card.addEventListener('click', function() {
+      serviceCards.forEach(c => {
+        c.classList.remove('active');
+        c.style.background = 'transparent';
+        c.style.color = '#2D2D2D';
+        const indicator = c.querySelector('.service-indicator');
+        if (indicator) indicator.style.background = 'transparent';
+      });
+      this.classList.add('active');
+      this.style.background = '#2D2D2D';
+      this.style.color = '#F6F4EF';
+      const indicator = this.querySelector('.service-indicator');
+      if (indicator) indicator.style.background = '#F6F4EF';
+    });
+
+    card.addEventListener('mouseenter', function() {
+      if (!this.classList.contains('active')) {
+        this.style.transform = 'translateY(-8px)';
+        this.style.boxShadow = '0 15px 50px rgba(0,0,0,0.1)';
+      }
+    });
+
+    card.addEventListener('mouseleave', function() {
+      if (!this.classList.contains('active')) {
+        this.style.transform = 'translateY(0)';
+        this.style.boxShadow = 'none';
+      }
+    });
+  });
+
+  const parallaxLayers = document.querySelectorAll('.parallax-layer, .parallax-layer-2');
+  document.addEventListener('mousemove', function(e) {
+    const mouseX = e.clientX / window.innerWidth - 0.5;
+    const mouseY = e.clientY / window.innerHeight - 0.5;
+    
+    parallaxLayers.forEach((layer, index) => {
+      const speed = (index + 1) * 10;
+      const x = mouseX * speed;
+      const y = mouseY * speed;
+      layer.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  });
+
+  const ctaButton = document.querySelector('.cta-button');
+  ctaButton.addEventListener('click', function() {
+    window.open('https://t.me/mapsyandex', '_blank');
+  });
+
+  const magneticBtns = document.querySelectorAll('.magnetic-btn');
+  magneticBtns.forEach(btn => {
+    btn.addEventListener('mouseenter', function() {
+      this.style.transform = 'scale(1.05)';
+    });
+    btn.addEventListener('mouseleave', function() {
+      this.style.transform = 'scale(1)';
+    });
+  });
+
+});
+</script>
+
+</body>
+</html>
