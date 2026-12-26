@@ -15,18 +15,24 @@
         .fade-up {
             animation: fadeUp 1s ease-out forwards;
             opacity: 0;
-            transform: translateY(30px);
         }
         .fade-up-delay-1 {
-            animation-delay: 0.2s;
+            animation: fadeUp 1s ease-out 0.2s forwards;
+            opacity: 0;
         }
         .fade-up-delay-2 {
-            animation-delay: 0.4s;
+            animation: fadeUp 1s ease-out 0.4s forwards;
+            opacity: 0;
         }
         .fade-up-delay-3 {
-            animation-delay: 0.6s;
+            animation: fadeUp 1s ease-out 0.6s forwards;
+            opacity: 0;
         }
         @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -37,129 +43,122 @@
 <body class="bg-[#080A0F] text-white overflow-x-hidden">
     <div class="relative min-h-screen">
         <div class="w-full lg:w-[68%] right-0 inset-y-0 absolute">
-            <img src="https://images.pexels.com/photos/3752169/pexels-photo-3752169.jpeg?auto=compress&cs=tinysrgb&w=1920" class="w-full h-full object-cover object-center opacity-75" alt="Детейлинг автомобиля">
+            <img src="https://images.pexels.com/photos/3752169/pexels-photo-3752169.jpeg?auto=compress&cs=tinysrgb&w=1600" class="w-full h-full object-cover object-center opacity-75" alt="Детейлинг автомобиля">
             <div class="absolute inset-0 bg-gradient-to-r from-[#080A0F] via-[#080A0F]/80 to-transparent"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-[#080A0F] via-transparent to-transparent"></div>
         </div>
 
-        <header class="relative z-10 px-6 lg:px-12 py-6">
-            <div class="max-w-[1400px] mx-auto flex items-center justify-between">
-                <div class="text-xl font-semibold tracking-tight">Delovoy-ton</div>
-                <nav class="hidden lg:flex items-center gap-8 text-sm text-white/80">
-                    <a href="#services" class="hover:text-white transition-all duration-500">Услуги</a>
-                    <a href="#portfolio" class="hover:text-white transition-all duration-500">Работы</a>
-                    <a href="#contacts" class="hover:text-white transition-all duration-500">Контакты</a>
+        <div class="relative z-10">
+            <header class="container mx-auto px-6 lg:px-12 pt-6">
+                <nav class="flex items-center justify-between fade-up">
+                    <div class="text-xl font-semibold tracking-tight">Delovoy-ton</div>
+                    <div class="hidden lg:flex items-center gap-8 text-sm text-white/80">
+                        <a href="#services" class="hover:text-white transition-all duration-500">Услуги</a>
+                        <a href="#portfolio" class="hover:text-white transition-all duration-500">Работы</a>
+                        <a href="#contacts" class="hover:text-white transition-all duration-500">Контакты</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <a href="tel:+79122842695" class="hidden md:block text-sm font-medium">+7 (912) 284-26-95</a>
+                        <a href="https://t.me/mapsyandex" target="_blank" class="bg-white text-[#080A0F] rounded-full px-6 py-2.5 text-sm font-medium hover:bg-white/90 transition-all duration-500 hover:-translate-y-0.5">Написать в Telegram</a>
+                    </div>
                 </nav>
-                <div class="flex items-center gap-4">
-                    <a href="tel:+79122842695" class="hidden md:block text-sm font-medium">+7 (912) 284-26-95</a>
-                    <a href="https://t.me/mapsyandex" target="_blank" class="bg-white text-[#080A0F] rounded-full px-6 py-2.5 text-sm font-medium hover:bg-white/90 transition-all duration-500 hover:-translate-y-0.5">Написать в Telegram</a>
-                </div>
-            </div>
-        </header>
+            </header>
 
-        <main class="relative z-10 px-6 lg:px-12 pt-16 lg:pt-24 pb-20">
-            <div class="max-w-[1400px] mx-auto">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-12">
+            <main class="container mx-auto px-6 lg:px-12 pt-20 lg:pt-32 pb-32">
+                <div class="flex flex-col lg:flex-row items-start justify-between gap-12">
                     <div class="max-w-2xl">
-                        <div class="inline-flex items-center gap-2 bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-full px-4 py-2 text-sm mb-8 fade-up">
+                        <div class="inline-flex items-center gap-2 bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-full px-4 py-2 mb-8 fade-up">
                             <span class="text-yellow-400">★</span>
-                            <span class="text-white/90">4.3</span>
-                            <span class="text-white/40">•</span>
-                            <span class="text-white/70">Екатеринбург</span>
+                            <span class="text-sm text-white/90">4.3 • Екатеринбург</span>
                         </div>
 
-                        <h1 class="text-4xl md:text-6xl font-semibold tracking-[-0.03em] leading-[1.06] text-white mb-6 fade-up fade-up-delay-1">
+                        <h1 class="text-4xl md:text-6xl font-semibold tracking-[-0.03em] leading-[1.06] text-white mb-6 fade-up-delay-1">
                             Профессиональный детейлинг вашего автомобиля
                         </h1>
 
-                        <p class="text-lg text-white/65 mb-8 max-w-xl leading-relaxed fade-up fade-up-delay-2">
+                        <p class="text-lg text-white/65 mb-10 max-w-xl leading-relaxed fade-up-delay-2">
                             Комплексная защита, полировка и химчистка с использованием премиальных материалов
                         </p>
 
-                        <div class="flex flex-col sm:flex-row gap-4 mb-12 fade-up fade-up-delay-3">
-                            <a href="tel:+79122842695" class="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white rounded-full px-7 py-3.5 font-medium transition-all duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-600/20">
-                                Рассчитать стоимость
-                                <span class="ml-2">↗</span>
+                        <div class="flex flex-col sm:flex-row gap-4 mb-12 fade-up-delay-3">
+                            <a href="tel:+79122842695" class="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white rounded-full px-7 py-3.5 font-medium transition-all duration-500 hover:-translate-y-1">
+                                Рассчитать стоимость ↗
                             </a>
                         </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 fade-up fade-up-delay-3">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 fade-up-delay-3">
                             <div class="flex items-start gap-3">
                                 <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2"></div>
                                 <div>
-                                    <div class="text-white/90 font-medium">Сертифицированные мастера</div>
-                                    <div class="text-sm text-white/50 mt-1">С опытом работы</div>
+                                    <div class="text-white font-medium mb-1">Гарантия качества</div>
+                                    <div class="text-sm text-white/60">На все виды работ</div>
                                 </div>
                             </div>
                             <div class="flex items-start gap-3">
                                 <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2"></div>
                                 <div>
-                                    <div class="text-white/90 font-medium">Премиум материалы</div>
-                                    <div class="text-sm text-white/50 mt-1">Оригинальная химия</div>
+                                    <div class="text-white font-medium mb-1">Премиум материалы</div>
+                                    <div class="text-sm text-white/60">Только проверенные бренды</div>
                                 </div>
                             </div>
                             <div class="flex items-start gap-3">
                                 <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2"></div>
                                 <div>
-                                    <div class="text-white/90 font-medium">Гарантия качества</div>
-                                    <div class="text-sm text-white/50 mt-1">На все виды работ</div>
+                                    <div class="text-white font-medium mb-1">Опытные мастера</div>
+                                    <div class="text-sm text-white/60">Сертифицированные специалисты</div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="lg:mr-12 fade-up fade-up-delay-3">
-                        <div class="bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-2xl p-6 w-full lg:w-80">
+                    <div class="lg:mr-12 fade-up-delay-3">
+                        <div class="bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-2xl p-6 w-full lg:w-80 hover:bg-white/[0.08] transition-all duration-500 hover:-translate-y-1">
                             <div id="service-card">
-                                <div class="text-sm text-white/50 mb-2">Популярная услуга</div>
-                                <h3 class="text-2xl font-semibold text-white mb-3" id="service-title">Комплексная полировка</h3>
-                                <div class="text-3xl font-bold text-white mb-4" id="service-price">от 15 000 ₽</div>
+                                <div class="text-sm text-white/60 mb-2">Популярная услуга</div>
+                                <h3 class="text-2xl font-semibold text-white mb-4" id="service-title">Керамическое покрытие</h3>
+                                <div class="text-3xl font-bold text-white mb-6" id="service-price">от 25 000 ₽</div>
                                 <div class="flex flex-wrap gap-2 mb-6">
-                                    <span class="inline-block bg-white/10 text-white/80 text-xs px-3 py-1.5 rounded-full" id="service-tag1">Удаление царапин</span>
-                                    <span class="inline-block bg-white/10 text-white/80 text-xs px-3 py-1.5 rounded-full" id="service-tag2">Защитное покрытие</span>
+                                    <span class="inline-block bg-white/10 text-white/90 text-xs px-3 py-1.5 rounded-full" id="tag-1">Защита на 2-3 года</span>
+                                    <span class="inline-block bg-white/10 text-white/90 text-xs px-3 py-1.5 rounded-full" id="tag-2">Гидрофобный эффект</span>
                                 </div>
                                 <div class="flex items-center justify-between pt-4 border-t border-white/10">
-                                    <button onclick="prevService()" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-all duration-500 hover:-translate-y-0.5">
-                                        <span class="text-white">←</span>
-                                    </button>
+                                    <button onclick="prevService()" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-all duration-500 text-white">←</button>
                                     <div class="flex gap-1.5">
                                         <div class="w-1.5 h-1.5 rounded-full bg-white" id="dot-0"></div>
                                         <div class="w-1.5 h-1.5 rounded-full bg-white/30" id="dot-1"></div>
                                         <div class="w-1.5 h-1.5 rounded-full bg-white/30" id="dot-2"></div>
                                     </div>
-                                    <button onclick="nextService()" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-all duration-500 hover:-translate-y-0.5">
-                                        <span class="text-white">→</span>
-                                    </button>
+                                    <button onclick="nextService()" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-all duration-500 text-white">→</button>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </main>
+            </main>
 
-        <footer class="relative z-10 px-6 lg:px-12 pb-6">
-            <div class="max-w-[1400px] mx-auto">
-                <div class="text-xs text-white/40 text-center border-t border-white/10 pt-6">
-                    Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (<a href="https://kostinyuk.netlify.app" target="_blank" class="hover:text-white/60 transition-all duration-500">kostinyuk.netlify.app</a>)
+            <footer class="absolute bottom-0 left-0 right-0 border-t border-white/10 py-4">
+                <div class="container mx-auto px-6 lg:px-12">
+                    <div class="text-xs text-white/40 text-center">
+                        Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+                    </div>
                 </div>
-            </div>
-        </footer>
+            </footer>
+        </div>
     </div>
 
     <script>
         const services = [
             {
-                title: 'Комплексная полировка',
-                price: 'от 15 000 ₽',
-                tag1: 'Удаление царапин',
-                tag2: 'Защитное покрытие'
-            },
-            {
                 title: 'Керамическое покрытие',
                 price: 'от 25 000 ₽',
-                tag1: 'Защита на 3 года',
+                tag1: 'Защита на 2-3 года',
                 tag2: 'Гидрофобный эффект'
+            },
+            {
+                title: 'Полировка кузова',
+                price: 'от 15 000 ₽',
+                tag1: 'Удаление царапин',
+                tag2: 'Восстановление блеска'
             },
             {
                 title: 'Химчистка салона',
@@ -171,33 +170,31 @@
 
         let currentIndex = 0;
 
-        function updateService(index) {
-            const service = services[index];
+        function updateService() {
+            const service = services[currentIndex];
             document.getElementById('service-title').textContent = service.title;
             document.getElementById('service-price').textContent = service.price;
-            document.getElementById('service-tag1').textContent = service.tag1;
-            document.getElementById('service-tag2').textContent = service.tag2;
+            document.getElementById('tag-1').textContent = service.tag1;
+            document.getElementById('tag-2').textContent = service.tag2;
 
-            for (let i = 0; i < services.length; i++) {
+            for (let i = 0; i < 3; i++) {
                 const dot = document.getElementById(`dot-${i}`);
-                if (i === index) {
-                    dot.classList.remove('bg-white/30');
-                    dot.classList.add('bg-white');
+                if (i === currentIndex) {
+                    dot.className = 'w-1.5 h-1.5 rounded-full bg-white';
                 } else {
-                    dot.classList.remove('bg-white');
-                    dot.classList.add('bg-white/30');
+                    dot.className = 'w-1.5 h-1.5 rounded-full bg-white/30';
                 }
             }
         }
 
         function nextService() {
             currentIndex = (currentIndex + 1) % services.length;
-            updateService(currentIndex);
+            updateService();
         }
 
         function prevService() {
             currentIndex = (currentIndex - 1 + services.length) % services.length;
-            updateService(currentIndex);
+            updateService();
         }
     </script>
 </body>
