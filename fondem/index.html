@@ -9,104 +9,185 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
-.font-manrope { font-family: 'Manrope', sans-serif; }
-.font-cormorant { font-family: 'Cormorant Garamond', serif; }
-.hero-animate { opacity: 0; transform: translateY(30px); animation: fadeInUp 1s ease forwards; }
-.hero-animate-delay-1 { animation-delay: 0.2s; }
-.hero-animate-delay-2 { animation-delay: 0.4s; }
-.hero-animate-delay-3 { animation-delay: 0.6s; }
-@keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
-.floating-card { transition: transform 0.3s ease-out; will-change: transform; }
-.btn-hover { transition: all 0.3s ease; }
-.btn-hover:hover { transform: translateY(-2px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
-.btn-hover:active { transform: translateY(0); }
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Inter', sans-serif;
+overflow-x: hidden;
+background: #F5F1EB;
+}
+.font-manrope {
+font-family: 'Manrope', sans-serif;
+}
+.font-cormorant {
+font-family: 'Cormorant Garamond', serif;
+}
+.hero-title {
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 1.2s ease forwards;
+}
+.hero-subtitle {
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 1.2s ease 0.2s forwards;
+}
+.hero-benefits {
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 1.2s ease 0.4s forwards;
+}
+.hero-cta {
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 1.2s ease 0.6s forwards;
+}
+.hero-rating {
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 1.2s ease 0.8s forwards;
+}
+@keyframes fadeInUp {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+.floating-card {
+transition: transform 0.3s ease-out;
+will-change: transform;
+}
+.btn-hover {
+transition: all 0.3s ease;
+}
+.btn-hover:hover {
+transform: translateY(-2px);
+box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.btn-hover:active {
+transform: translateY(0);
+}
+.mosaic-grid {
+opacity: 0;
+animation: fadeInUp 1.2s ease 0.3s forwards;
+}
+.rating-star {
+color: #F59E0B;
+}
 </style>
 </head>
 <body class="bg-[#F5F1EB]">
+
 <div class="min-h-screen relative overflow-hidden">
-<header class="relative z-50 px-6 lg:px-12 pt-6 lg:pt-8">
-<div class="max-w-7xl mx-auto flex items-center justify-between">
-<div class="flex items-center gap-12">
-<h1 class="font-cormorant text-3xl lg:text-4xl font-semibold text-[#1A1A1A] tracking-tight">Fondem</h1>
-<div class="hidden lg:flex items-center gap-2 text-sm text-[#6B6B6B]">
-<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-<span class="font-manrope">Екатеринбург</span>
+
+<header class="relative z-50 px-6 lg:px-12 py-6">
+<div class="max-w-[1400px] mx-auto flex items-center justify-between">
+<div class="font-cormorant text-3xl font-semibold text-[#1A1A1A] tracking-tight">
+Fondem
 </div>
+<div class="hidden md:flex items-center gap-8">
+<div class="flex items-center gap-2 text-[#1A1A1A]/70 text-sm font-manrope">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+</svg>
+<span>Екатеринбург</span>
 </div>
-<div class="flex items-center gap-4 lg:gap-6">
-<a href="tel:+79920004988" class="hidden lg:block font-manrope text-base lg:text-lg font-semibold text-[#1A1A1A] hover:text-[#8B7355] transition">+7 (992) 000-49-88</a>
-<div class="flex items-center gap-2">
-<a href="https://t.me/fondemru" target="_blank" class="w-10 h-10 rounded-full bg-[#1A1A1A] flex items-center justify-center hover:bg-[#8B7355] transition">
-<svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-1.969 9.303-2.362 11.339-.166.863-.492 1.152-.808 1.182-.686.063-1.206-.453-1.87-.888-1.04-.681-1.628-1.106-2.636-1.77-1.166-.768-.41-1.19.254-1.88.174-.181 3.192-2.926 3.25-3.175.007-.031.014-.145-.054-.206-.068-.061-.168-.04-.24-.023-.103.024-1.73 1.1-4.88 3.228-.462.317-.88.472-1.255.465-.413-.008-1.208-.234-1.8-.426-.724-.236-1.3-.361-1.25-.762.026-.21.308-.424.848-.643 3.321-1.448 5.535-2.403 6.642-2.867 3.162-1.317 3.818-1.547 4.246-1.555.094-.001.305.022.442.134.115.095.147.223.162.313.015.09.034.294.02.454z"/></svg>
+<a href="tel:+79920004988" class="font-manrope font-semibold text-[#1A1A1A] text-lg hover:text-[#8B7355] transition">
++7 (992) 000-49-88
 </a>
-<a href="https://wa.me/79920004988" target="_blank" class="w-10 h-10 rounded-full bg-[#1A1A1A] flex items-center justify-center hover:bg-[#8B7355] transition">
-<svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+<div class="flex items-center gap-3">
+<a href="https://t.me/fondemru" target="_blank" class="w-10 h-10 rounded-full bg-[#1A1A1A]/5 hover:bg-[#1A1A1A]/10 flex items-center justify-center transition">
+<svg class="w-5 h-5 text-[#1A1A1A]" fill="currentColor" viewBox="0 0 24 24">
+<path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18.717-1.969 9.283-2.781 12.314-.344 1.283-.688 1.715-1.125 1.758-.963.088-1.688-.636-2.625-1.246-1.469-.957-2.297-1.553-3.719-2.486-1.641-1.072-.578-1.662.359-2.625.246-.252 4.5-4.125 4.594-4.477.012-.044.023-.209-.078-.297-.102-.088-.252-.058-.359-.034-.154.034-2.602 1.653-7.344 4.855-.695.478-1.324.711-1.887.699-.621-.014-1.816-.351-2.703-.639-.884-.288-1.586-.44-1.527-.93.031-.255.375-.516.906-.783 3.563-1.554 5.938-2.58 7.125-3.078 3.391-1.406 4.094-1.65 4.547-1.656.102 0 .328.023.477.141.125.102.16.238.176.336.016.098.035.32.02.494z"/>
+</svg>
+</a>
+<a href="https://wa.me/79920004988" target="_blank" class="w-10 h-10 rounded-full bg-[#1A1A1A]/5 hover:bg-[#1A1A1A]/10 flex items-center justify-center transition">
+<svg class="w-5 h-5 text-[#1A1A1A]" fill="currentColor" viewBox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+</svg>
 </a>
 </div>
 </div>
+<button class="md:hidden w-10 h-10 flex items-center justify-center">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+</svg>
+</button>
 </div>
 </header>
 
-<main class="relative z-10 px-6 lg:px-12 pt-16 lg:pt-24 pb-20">
-<div class="max-w-7xl mx-auto">
-<div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-<div class="space-y-8">
-<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#8B7355]/10 border border-[#8B7355]/20 hero-animate">
-<div class="w-2 h-2 rounded-full bg-[#8B7355] animate-pulse"></div>
-<span class="font-manrope text-sm font-medium text-[#8B7355]">Производство в Екатеринбурге</span>
+<main class="relative z-10 px-6 lg:px-12 pt-12 pb-24">
+<div class="max-w-[1400px] mx-auto">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<div class="hero-title">
+<h1 class="font-cormorant text-6xl lg:text-7xl xl:text-8xl font-semibold text-[#1A1A1A] uppercase leading-[0.95] mb-6 tracking-tight">
+Мебель<br>на заказ
+</h1>
+</div>
+<div class="hero-subtitle">
+<p class="font-manrope text-xl lg:text-2xl text-[#1A1A1A]/70 mb-10 leading-relaxed">
+Создаём уникальные интерьерные решения<br class="hidden lg:block"> для вашего дома в Екатеринбурге
+</p>
 </div>
 
-<div class="space-y-6 hero-animate hero-animate-delay-1">
-<h2 class="font-cormorant text-5xl lg:text-7xl font-semibold text-[#1A1A1A] leading-[1.1] uppercase">Мебель<br/>по вашему<br/>проекту</h2>
-<p class="font-manrope text-lg lg:text-xl text-[#6B6B6B] leading-relaxed max-w-lg">Создаём уникальные интерьерные решения с гарантией качества и точным соблюдением сроков</p>
+<div class="hero-benefits mb-12 space-y-4">
+<div class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-[#8B7355] flex items-center justify-center flex-shrink-0 mt-1">
+<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/>
+</svg>
+</div>
+<div>
+<p class="font-manrope text-lg text-[#1A1A1A] font-medium">Индивидуальный дизайн-проект</p>
+<p class="text-[#1A1A1A]/60 text-sm mt-1">Учитываем все ваши пожелания и особенности пространства</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-[#8B7355] flex items-center justify-center flex-shrink-0 mt-1">
+<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/>
+</svg>
+</div>
+<div>
+<p class="font-manrope text-lg text-[#1A1A1A] font-medium">Собственное производство</p>
+<p class="text-[#1A1A1A]/60 text-sm mt-1">Контролируем качество на каждом этапе изготовления</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-[#8B7355] flex items-center justify-center flex-shrink-0 mt-1">
+<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/>
+</svg>
+</div>
+<div>
+<p class="font-manrope text-lg text-[#1A1A1A] font-medium">Гарантия 3 года</p>
+<p class="text-[#1A1A1A]/60 text-sm mt-1">Уверены в долговечности наших изделий</p>
+</div>
+</div>
 </div>
 
-<div class="space-y-4 hero-animate hero-animate-delay-2">
-<div class="flex items-start gap-3">
-<div class="w-6 h-6 rounded-full bg-[#8B7355] flex items-center justify-center flex-shrink-0 mt-0.5">
-<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-</div>
-<p class="font-manrope text-base text-[#1A1A1A]">Бесплатный замер и дизайн-проект в подарок</p>
-</div>
-<div class="flex items-start gap-3">
-<div class="w-6 h-6 rounded-full bg-[#8B7355] flex items-center justify-center flex-shrink-0 mt-0.5">
-<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-</div>
-<p class="font-manrope text-base text-[#1A1A1A]">Собственное производство — контроль на всех этапах</p>
-</div>
-<div class="flex items-start gap-3">
-<div class="w-6 h-6 rounded-full bg-[#8B7355] flex items-center justify-center flex-shrink-0 mt-0.5">
-<svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-</div>
-<p class="font-manrope text-base text-[#1A1A1A]">Гарантия 3 года и сервисное обслуживание</p>
-</div>
-</div>
-
-<div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 hero-animate hero-animate-delay-3">
-<button class="group px-8 py-4 bg-[#1A1A1A] text-white font-manrope font-semibold text-base rounded-full flex items-center gap-3 btn-hover">
-<span>Оставить заявку</span>
-<svg class="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+<div class="hero-cta flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-10">
+<button class="btn-hover group bg-[#1A1A1A] text-white px-8 py-4 rounded-full font-manrope font-semibold text-lg flex items-center gap-3 shadow-lg">
+Заказать расчёт
+<svg class="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7v10"/>
+</svg>
 </button>
-<div class="flex items-center gap-3">
-<div class="flex -space-x-2">
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#D4C4B0] to-[#8B7355] border-2 border-[#F5F1EB]"></div>
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#8B7355] to-[#6B5B4A] border-2 border-[#F5F1EB]"></div>
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#A89580] to-[#8B7355] border-2 border-[#F5F1EB]"></div>
-</div>
-<div class="flex flex-col">
-<div class="flex items-center gap-1">
-<svg class="w-4 h-4 text-[#F59E0B]" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-<span class="font-manrope text-sm font-semibold text-[#1A1A1A]">4.3</span>
-<span class="font-manrope text-sm text-[#6B6B6B]">(9 отзывов)</span>
-</div>
-</div>
-</div>
-</div>
+<a href="tel:+79920004988" class="btn-hover bg-[#8B7355]/10 text-[#1A1A1A] px-8 py-4 rounded-full font-manrope font-semibold text-lg hover:bg-[#8B7355]/20 transition">
+Позвонить сейчас
+</a>
 </div>
 
-<div class="relative lg:h-[600px]">
-<div class="floating-card absolute top-0 right-0 lg:right-12 w-72 lg:w-80 bg-white rounded-3xl shadow-2xl overflow-hidden" data-depth="0.15">
-<div class="relative h-64 bg-gradient-to-br from-[#D4C4B0] to-[#8B7355] overflow-hidden">
-<div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiIHN0cm9rZS13aWR0aD0iMSIvPjwvcGF0dGV
+<div class="hero-rating flex items-center gap-6">
+<div class="flex items-center gap-2">
+<div class="flex">
+<svg class="w-5 h-5 rating-star" fill="currentColor" viewBox="0 0 20 20">
+<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+</svg>
+<svg class="w-5 h-5 rating-star" fill="currentColor" viewBox="0 0 20 20">
+<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-
