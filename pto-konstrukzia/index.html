@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пто-конструкция — Аренда спецтехники в Екатеринбурге</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Manrope', sans-serif; }
+        .hero-fade { animation: fadeUp 1.2s ease-out; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-[#080A0F] text-white overflow-x-hidden">
+    <div class="relative min-h-screen">
+        <div class="absolute right-0 inset-y-0 w-full lg:w-[68%]">
+            <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?auto=format&fit=crop&w=1600&q=85" class="w-full h-full object-cover object-center opacity-75" alt="">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#080A0F] via-[#080A0F]/95 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#080A0F] via-transparent to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+            <header class="flex items-center justify-between py-6 hero-fade">
+                <div class="text-xl font-semibold tracking-tight">Пто-конструкция</div>
+                <nav class="hidden md:flex items-center gap-8 text-sm text-white/70">
+                    <a href="#services" class="hover:text-white transition-all duration-500">Услуги</a>
+                    <a href="#about" class="hover:text-white transition-all duration-500">О компании</a>
+                    <a href="#contacts" class="hover:text-white transition-all duration-500">Контакты</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+79122431993" class="hidden lg:block text-sm font-medium">+7 (912) 243-19-93</a>
+                    <a href="https://wa.me/89226418090" class="bg-white text-[#080A0F] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-white/90 transition-all duration-500 hover:-translate-y-0.5">Написать</a>
+                </div>
+            </header>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center min-h-[calc(100vh-120px)] py-12">
+                <div class="hero-fade" style="animation-delay: 0.2s;">
+                    <div class="inline-flex items-center gap-2 bg-white/[0.08] backdrop-blur-sm border border-white/15 rounded-full px-4 py-2 text-xs mb-6">
+                        <span class="text-amber-400">★</span>
+                        <span class="text-white/90">4.1 • Екатеринбург</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-6xl font-semibold tracking-[-0.03em] leading-[1.06] text-white mb-6">
+                        Аренда спецтехники<br>с доставкой на объект
+                    </h1>
+                    
+                    <p class="text-lg text-white/65 mb-8 max-w-lg leading-relaxed">
+                        Экскаваторы, погрузчики, самосвалы и другая техника для строительства и земляных работ
+                    </p>
+
+                    <div class="space-y-3 mb-10 text-white/75 text-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div>
+                            <span>Техника в исправном состоянии с документами</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div>
+                            <span>Доставка на объект в день обращения</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div>
+                            <span>Почасовая и посуточная аренда</span>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/89226418090" class="inline-block bg-amber-500 hover:bg-amber-400 text-[#080A0F] rounded-full px-7 py-3.5 font-medium transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-amber-500/30">
+                        Рассчитать стоимость ↗
+                    </a>
+                </div>
+
+                <div class="hidden lg:flex justify-end hero-fade" style="animation-delay: 0.4s;">
+                    <div class="bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-2xl p-6 w-80" id="serviceCard">
+                        <div class="text-xs text-white/50 uppercase tracking-wider mb-3">Популярная услуга</div>
+                        <h3 class="text-2xl font-semibold mb-2 service-title">Экскаватор-погрузчик</h3>
+                        <div class="text-3xl font-bold text-amber-400 mb-4 service-price">от 1800 ₽/час</div>
+                        <div class="flex gap-2 mb-6">
+                            <span class="bg-white/10 text-white/80 px-3 py-1 rounded-full text-xs service-tag1">С оператором</span>
+                            <span class="bg-white/10 text-white/80 px-3 py-1 rounded-full text-xs service-tag2">Доставка</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                            <button onclick="prevService()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 transition-all duration-500 flex items-center justify-center">←</button>
+                            <div class="flex gap-1.5">
+                                <div class="w-1.5 h-1.5 rounded-full bg-amber-400 dot" id="dot0"></div>
+                                <div class="w-1.5 h-1.5 rounded-full bg-white/30 dot" id="dot1"></div>
+                                <div class="w-1.5 h-1.5 rounded-full bg-white/30 dot" id="dot2"></div>
+                            </div>
+                            <button onclick="nextService()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 transition-all duration-500 flex items-center justify-center">→</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-[#080A0F]/80 backdrop-blur-sm">
+            <div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 text-xs text-white/40 text-center">
+                Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const services = [
+            { title: 'Экскаватор-погрузчик', price: 'от 1800 ₽/час', tag1: 'С оператором', tag2: 'Доставка' },
+            { title: 'Самосвал 20 тонн', price: 'от 2200 ₽/час', tag1: 'До 20 тонн', tag2: 'По городу' },
+            { title: 'Фронтальный погрузчик', price: 'от 2000 ₽/час', tag1: 'С ковшом', tag2: 'Опытный оператор' }
+        ];
+        let currentIndex = 0;
+
+        function updateService() {
+            const service = services[currentIndex];
+            document.querySelector('.service-title').textContent = service.title;
+            document.querySelector('.service-price').textContent = service.price;
+            document.querySelector('.service-tag1').textContent = service.tag1;
+            document.querySelector('.service-tag2').textContent = service.tag2;
+            document.querySelectorAll('.dot').forEach((dot, i) => {
+                dot.className = i === currentIndex ? 'w-1.5 h-1.5 rounded-full bg-amber-400 dot' : 'w-1.5 h-1.5 rounded-full bg-white/30 dot';
+            });
+        }
+
+        function nextService() {
+            currentIndex = (currentIndex + 1) % services.length;
+            updateService();
+        }
+
+        function prevService() {
+            currentIndex = (currentIndex - 1 + services.length) % services.length;
+            updateService();
+        }
+    </script>
+</body>
+</html>
