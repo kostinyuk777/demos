@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xlab — Детейлинг центр в Екатеринбурге</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .fade-up {
+            animation: fadeUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        .fade-up-delay-1 {
+            animation-delay: 0.2s;
+        }
+        .fade-up-delay-2 {
+            animation-delay: 0.4s;
+        }
+        .fade-up-delay-3 {
+            animation-delay: 0.6s;
+        }
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#080A0F] text-white overflow-x-hidden">
+    <div class="relative min-h-screen">
+        <div class="w-full lg:w-[68%] right-0 inset-y-0 absolute">
+            <img src="https://images.unsplash.com/photo-1619405399517-d7fce0f13302?auto=format&fit=crop&w=1600&q=85" class="w-full h-full object-cover object-center opacity-75" alt="Детейлинг автомобиля">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#080A0F] via-[#080A0F]/95 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#080A0F] via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10">
+            <header class="container mx-auto px-6 py-6 flex items-center justify-between">
+                <div class="text-2xl font-semibold tracking-tight fade-up">Xlab</div>
+                <nav class="hidden lg:flex items-center gap-8 text-sm fade-up fade-up-delay-1">
+                    <a href="#services" class="text-white/70 hover:text-white transition-all duration-500">Услуги</a>
+                    <a href="#portfolio" class="text-white/70 hover:text-white transition-all duration-500">Работы</a>
+                    <a href="#contacts" class="text-white/70 hover:text-white transition-all duration-500">Контакты</a>
+                </nav>
+                <div class="flex items-center gap-4 fade-up fade-up-delay-2">
+                    <a href="tel:+79222221957" class="hidden md:block text-sm font-medium">+7 (922) 222-19-57</a>
+                    <a href="https://t.me/Xlab_Detailing" class="bg-white text-[#080A0F] rounded-full px-6 py-2.5 text-sm font-medium hover:bg-white/90 hover:scale-105 transition-all duration-500">Написать в Telegram</a>
+                </div>
+            </header>
+
+            <main class="container mx-auto px-6 pt-16 pb-20 lg:pt-24 lg:pb-32">
+                <div class="flex flex-col lg:flex-row items-start justify-between gap-12">
+                    <div class="max-w-2xl">
+                        <div class="inline-flex items-center gap-2 bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-full px-4 py-2 mb-8 fade-up">
+                            <span class="text-yellow-400">★</span>
+                            <span class="text-sm text-white/80">4.4 • Екатеринбург</span>
+                        </div>
+
+                        <h1 class="text-4xl md:text-6xl font-semibold tracking-[-0.03em] leading-[1.06] text-white mb-6 fade-up fade-up-delay-1">
+                            Профессиональный детейлинг автомобилей
+                        </h1>
+
+                        <p class="text-lg text-white/65 mb-10 max-w-xl leading-relaxed fade-up fade-up-delay-2">
+                            Комплексная защита, полировка и химчистка премиум-уровня для вашего автомобиля
+                        </p>
+
+                        <div class="space-y-4 mb-10 fade-up fade-up-delay-3">
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2.5"></div>
+                                <p class="text-white/75">Керамические покрытия с гарантией до 5 лет</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2.5"></div>
+                                <p class="text-white/75">Профессиональное оборудование и сертифицированные составы</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2.5"></div>
+                                <p class="text-white/75">Детальная консультация и подбор оптимального решения</p>
+                            </div>
+                        </div>
+
+                        <a href="https://t.me/Xlab_Detailing" class="inline-block bg-blue-600 hover:bg-blue-500 hover:scale-105 text-white rounded-full px-7 py-3.5 font-medium transition-all duration-500 fade-up fade-up-delay-3">
+                            Рассчитать стоимость ↗
+                        </a>
+                    </div>
+
+                    <div class="bg-white/[0.06] backdrop-blur-xl border border-white/15 rounded-2xl p-6 w-full lg:w-80 fade-up fade-up-delay-3" id="serviceCard">
+                        <div class="service-content">
+                            <div class="flex items-start justify-between mb-4">
+                                <h3 class="text-xl font-semibold text-white">Керамическое покрытие</h3>
+                                <div class="text-right">
+                                    <div class="text-2xl font-semibold text-white">от 25 000 ₽</div>
+                                </div>
+                            </div>
+                            <p class="text-white/65 text-sm mb-6 leading-relaxed">Долговременная защита кузова с эффектом самоочищения и глубоким блеском</p>
+                            <div class="flex gap-2 mb-6">
+                                <span class="text-xs bg-white/10 text-white/80 px-3 py-1.5 rounded-full">2-3 дня</span>
+                                <span class="text-xs bg-white/10 text-white/80 px-3 py-1.5 rounded-full">Гарантия 5 лет</span>
+                            </div>
+                            <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                                <button onclick="prevService()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-500 hover:scale-110">
+                                    <span class="text-white">←</span>
+                                </button>
+                                <div class="flex gap-1.5">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-white service-dot active"></div>
+                                    <div class="w-1.5 h-1.5 rounded-full bg-white/30 service-dot"></div>
+                                    <div class="w-1.5 h-1.5 rounded-full bg-white/30 service-dot"></div>
+                                </div>
+                                <button onclick="nextService()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-500 hover:scale-110">
+                                    <span class="text-white">→</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <footer class="absolute bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-[#080A0F]/80 backdrop-blur-sm">
+            <div class="container mx-auto px-6 py-4">
+                <p class="text-xs text-white/40 text-center">
+                    Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const services = [
+            {
+                title: 'Керамическое покрытие',
+                price: 'от 25 000 ₽',
+                description: 'Долговременная защита кузова с эффектом самоочищения и глубоким блеском',
+                tags: ['2-3 дня', 'Гарантия 5 лет']
+            },
+            {
+                title: 'Полировка кузова',
+                price: 'от 15 000 ₽',
+                description: 'Устранение царапин, восстановление блеска и подготовка к защитным покрытиям',
+                tags: ['1-2 дня', 'Эффект зеркала']
+            },
+            {
+                title: 'Комплексная химчистка',
+                price: 'от 8 000 ₽',
+                description: 'Глубокая очистка салона с удалением пятен, запахов и восстановлением материалов',
+                tags: ['1 день', 'Экосоставы']
+            }
+        ];
+
+        let currentService = 0;
+
+        function updateService() {
+            const service = services[currentService];
+            const card = document.getElementById('serviceCard');
+            
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(10px)';
+            
+            setTimeout(() => {
+                card.querySelector('h3').textContent = service.title;
+                card.querySelector('.text-2xl').textContent = service.price;
+                card.querySelector('p').textContent = service.description;
+                
+                const tagsContainer = card.querySelector('.flex.gap-2');
+                tagsContainer.innerHTML = service.tags.map(tag => 
+                    `<span class="text-xs bg-white/10 text-white/80 px-3 py-1.5 rounded-full">${tag}</span>`
+                ).join('');
+                
+                const dots = card.querySelectorAll('.service-dot');
+                dots.forEach((dot, index) => {
+                    if (index === currentService) {
+                        dot.classList.add('active');
+                        dot.classList.remove('bg-white/30');
+                        dot.classList.add('bg-white');
+                    } else {
+                        dot.classList.remove('active');
+                        dot.classList.remove('bg-white');
+                        dot.classList.add('bg-white/30');
+                    }
+                });
+                
+                card.style.transition = 'all 0.5s ease';
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, 250);
+        }
+
+        function nextService() {
+            currentService = (currentService + 1) % services.length;
+            updateService();
+        }
+
+        function prevService() {
+            currentService = (currentService - 1 + services.length) % services.length;
+            updateService();
+        }
+    </script>
+</body>
+</html>
