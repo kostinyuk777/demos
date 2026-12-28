@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кудринский и партнеры — Юридические услуги в Екатеринбурге</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Manrope',sans-serif}
+.serif{font-family:'Cormorant Garamond',serif}
+.anim-1{animation:fadeUp 1s ease 0.2s both}
+.anim-2{animation:fadeUp 1s ease 0.4s both}
+.anim-3{animation:fadeUp 1s ease 0.6s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body class="bg-white text-zinc-900">
+<div class="max-w-6xl mx-auto mt-5 px-7 py-3.5 bg-white/70 backdrop-blur-xl border border-black/10 shadow-sm rounded-full flex items-center justify-between">
+<div class="font-semibold text-sm">Кудринский и партнеры</div>
+<div class="flex items-center gap-6">
+<a href="tel:+79655234114" class="text-sm font-medium hidden md:block">+7 (965) 523-41-14</a>
+<a href="https://t.me/mapsyandex" class="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-full hover:bg-blue-700 transition">Написать</a>
+</div>
+</div>
+
+<div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h1 class="serif font-medium text-5xl md:text-6xl leading-[0.95] tracking-tight text-zinc-900 anim-1">Защитим ваши интересы на любом уровне</h1>
+<p class="mt-6 text-lg text-zinc-600 leading-relaxed anim-2">Профессиональные юридические услуги в Екатеринбурге. Работаем с частными лицами и бизнесом</p>
+<a href="https://t.me/mapsyandex" class="mt-8 inline-flex items-center gap-2 px-7 py-4 bg-zinc-900 text-white font-medium rounded-full hover:bg-zinc-800 transition anim-3">Записаться ↗</a>
+
+<div class="mt-12 flex items-center gap-3 anim-3">
+<div class="text-3xl font-semibold text-zinc-900">5.0</div>
+<div class="text-sm text-zinc-600 leading-tight">Рейтинг на основе<br>48 отзывов клиентов</div>
+</div>
+</div>
+
+<div class="anim-2">
+<img src="hero.jpg" alt="Юридические услуги" class="w-full h-[450px] object-cover rounded-3xl shadow-xl">
+</div>
+</div>
+
+<div class="max-w-6xl mx-auto px-6 pb-16 grid md:grid-cols-3 gap-8">
+<div class="anim-1">
+<div class="text-blue-600 font-semibold mb-2">Опыт</div>
+<div class="text-zinc-600 leading-relaxed">Высокий уровень профессионализма в сложных делах</div>
+</div>
+<div class="anim-2">
+<div class="text-blue-600 font-semibold mb-2">Доверие</div>
+<div class="text-zinc-600 leading-relaxed">Прозрачная работа и честные условия сотрудничества</div>
+</div>
+<div class="anim-3">
+<div class="text-blue-600 font-semibold mb-2">Результат</div>
+<div class="text-zinc-600 leading-relaxed">Комплексный подход к решению ваших задач</div>
+</div>
+</div>
+
+<div class="max-w-6xl mx-auto px-6 pb-8 text-center text-xs text-zinc-400 leading-relaxed">
+Интерактивный концепт создан специально для компании • Дизайн и разработка: Валерия Костинюк (kostinyuk.netlify.app)
+</div>
+
+<style>
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: translateY(0); } }
+  .anim-1 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+  .anim-2 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards; }
+  .anim-3 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards; }
+  .parallax-img { transition: transform 0.2s ease-out; will-change: transform; }
+</style>
+<script>
+  document.addEventListener('mousemove', (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 18;
+    const y = (e.clientY / window.innerHeight - 0.5) * 18;
+    document.querySelectorAll('.parallax-img').forEach(el => {
+      el.style.transform = `translate3d(${x}px, ${y}px, 0) scale(1.04)`;
+    });
+  }, { passive: true });
+</script>
+
+</body>
+</html>
