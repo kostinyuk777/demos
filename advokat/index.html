@@ -1,0 +1,97 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'"><title>Адвокат</title><style>*{box-sizing:border-box}html,body{margin:0;max-width:100%;overflow-x:hidden}img{max-width:100%;display:block}</style></head><body><style>
+  :root {
+    --ink: #1a1a1a;
+    --paper: #f4f2ef;
+    --gold: #b89d7c;
+    --font-main: 'Georgia', serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-main);
+    line-height: 1.4;
+    overflow-x: hidden;
+  }
+  header {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: rgba(244, 242, 239, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(26, 26, 26, 0.1);
+    border-radius: 50px;
+  }
+  .nav-logo { font-weight: 700; letter-spacing: -0.5px; text-transform: uppercase; font-size: 14px; }
+  .nav-meta { font-size: 12px; color: #666; }
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    padding-top: 80px;
+  }
+  .content-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 80px;
+  }
+  .visual-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5e3e0;
+    position: relative;
+  }
+  .eyebrow { text-transform: uppercase; font-size: 11px; letter-spacing: 2px; margin-bottom: 20px; color: var(--gold); }
+  h1 { font-size: 64px; line-height: 1.1; margin-bottom: 30px; font-weight: 400; letter-spacing: -1px; }
+  p { font-size: 18px; max-width: 450px; margin-bottom: 40px; color: #444; }
+  .cta {
+    display: inline-block;
+    padding: 18px 36px;
+    background: var(--ink);
+    color: var(--paper);
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s;
+  }
+  .cta:hover { background: var(--gold); }
+  .typography-hero {
+    font-size: 12rem;
+    font-weight: 700;
+    color: rgba(26, 26, 26, 0.05);
+    transform: rotate(-90deg);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; }
+    .visual-side { display: none; }
+    .content-side { padding: 0 30px; }
+    h1 { font-size: 42px; }
+  }
+</style>
+
+<header>
+  <div class="nav-logo">Адвокатская практика</div>
+  <div class="nav-meta">Екатеринбург · Рейтинг 4.5</div>
+</header>
+
+<main>
+  <section class="content-side">
+    <div class="eyebrow">Юридическая помощь</div>
+    <h1>Правовая защита<br>в Екатеринбурге</h1>
+    <p>Профессиональное сопровождение сложных юридических споров. Анализируем детали, выстраиваем стратегию и представляем ваши интересы в суде, опираясь на актуальную практику.</p>
+    <a href="https://t.me/mapsyandex" class="cta">Записаться на консультацию</a>
+  </section>
+  
+  <section class="visual-side">
+    <div class="typography-hero">JUSTITIA</div>
+  </section>
+</main><footer id="concept-note" style="position:relative;border-top:1px solid #8885;padding:12px 4vw;font:400 11px/1.5 system-ui,sans-serif;opacity:.8;display:block;text-align:center"><div>Екатеринбург · Рейтинг: 4.5</div><div>Интерактивный концепт создан специально для компании • Дизайн и разработка: <a href="https://kostinyuk.netlify.app" style="color:inherit">Валерия Костинюк (kostinyuk.netlify.app)</a></div></footer></body></html>
