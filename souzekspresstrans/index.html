@@ -13,14 +13,19 @@ body{font-family:'Manrope',sans-serif;overflow-x:hidden}
 .cormorant{font-family:'Cormorant Garamond',serif}
 .anim-up{animation:slideUp 1.2s cubic-bezier(.16,1,.3,1) forwards;opacity:0}
 @keyframes slideUp{to{opacity:1;transform:translateY(0)}from{transform:translateY(40px)}}
-.parallax-img{animation:zoomIn 1.6s cubic-bezier(.16,1,.3,1) forwards;transform:scale(1.1)}
+.parallax-img{animation:zoomIn 1.6s cubic-bezier(.16,1,.3,1) forwards;transform:scale(1.1);position:relative}
+.parallax-img::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.5) 100%);border-radius:1.5rem;z-index:1}
 @keyframes zoomIn{to{transform:scale(1)}}
 .glass-card{backdrop-filter:blur(20px);background:rgba(255,255,255,0.88);animation:slideInLeft 1.4s cubic-bezier(.16,1,.3,1) .4s forwards;opacity:0;transform:translateX(-60px)}
 @keyframes slideInLeft{to{opacity:1;transform:translateX(0)}}
-.pulse-dot{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}
+.pulse-dot{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite;position:relative;z-index:10}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.15)}}
 .btn-hover{transition:all .3s cubic-bezier(.4,0,.2,1)}
 .btn-hover:hover{transform:translateY(-2px);box-shadow:0 20px 25px -5px rgba(0,0,0,.1)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+@media(max-width:768px){
+.hero-grid{grid-template-columns:1fr;gap:2rem}
+}
 </style>
 </head>
 <body class="bg-zinc-900 text-white">
@@ -36,21 +41,22 @@ body{font-family:'Manrope',sans-serif;overflow-x:hidden}
 <a href="https://wa.me/79221022770?text=%D0%9E%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5+%D0%B8%D0%B7+%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81+%D0%9A%D0%B0%D1%80%D1%82%0A%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!+%D0%9C%D0%B5%D0%BD%D1%8F+%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE+%D0%B2%D0%B0%D1%88%D0%B5+%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5" class="bg-yellow-400 text-zinc-900 px-5 py-2.5 rounded-full font-semibold text-sm btn-hover">WhatsApp</a>
 </div>
 </header>
-<main class="min-h-screen pt-24 pb-16 px-6 flex flex-col items-center justify-between">
-<div class="max-w-5xl w-full text-center mb-12">
+<main class="min-h-screen pt-32 pb-16 px-6 flex items-center justify-center">
+<div class="max-w-7xl w-full hero-grid">
+<div class="text-left">
 <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight anim-up">
 Грузоперевозки<br/>по Екатеринбургу<br/>
 <span class="text-yellow-400">без переплат</span>
 </h1>
-<p class="text-xl md:text-2xl text-zinc-400 mb-8 max-w-2xl mx-auto anim-up" style="animation-delay:.2s">
+<p class="text-xl md:text-2xl text-zinc-400 mb-8 max-w-xl anim-up" style="animation-delay:.2s">
 Переезды, доставка грузов, спецтехника — работаем с 2010 года
 </p>
 <a href="https://t.me/+79221022770" class="inline-block bg-yellow-400 text-zinc-900 px-10 py-4 rounded-full font-bold text-lg btn-hover anim-up" style="animation-delay:.3s">
 Рассчитать стоимость
 </a>
 </div>
-<div class="max-w-7xl w-full relative">
-<img src="hero.jpg" alt="Грузоперевозки" class="w-full h-[360px] md:h-[480px] object-cover rounded-3xl shadow-2xl parallax-img">
+<div class="relative">
+<img src="hero.jpg" alt="Грузоперевозки" class="w-full h-[400px] md:h-[520px] object-cover rounded-3xl shadow-2xl parallax-img">
 <div class="absolute top-[25%] left-[30%] w-12 h-12 bg-yellow-400 text-zinc-900 rounded-full flex items-center justify-center text-2xl font-bold pulse-dot cursor-pointer">+</div>
 <div class="absolute top-[60%] right-[20%] w-12 h-12 bg-yellow-400 text-zinc-900 rounded-full flex items-center justify-center text-2xl font-bold pulse-dot cursor-pointer" style="animation-delay:.5s">+</div>
 <div class="glass-card absolute bottom-8 left-8 p-6 rounded-2xl shadow-xl max-w-xs">
@@ -66,6 +72,7 @@ body{font-family:'Manrope',sans-serif;overflow-x:hidden}
 </div>
 <p class="text-zinc-700 text-sm font-medium">29 отзывов на картах</p>
 <p class="text-zinc-500 text-xs mt-2">Екатеринбург</p>
+</div>
 </div>
 </div>
 </main>
