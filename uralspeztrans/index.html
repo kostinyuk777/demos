@@ -1,73 +1,78 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>УралСпецТранс — Аренда спецтехники в&nbsp;Екатеринбурге</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Manrope',sans-serif;background:#0F172A;color:#fff;overflow-x:hidden}
-.cormorant{font-family:'Cormorant Garamond',serif}
-.anim-up{animation:slideUp 1.2s cubic-bezier(.16,1,.3,1) forwards;opacity:0}
-@keyframes slideUp{to{opacity:1;transform:translateY(0)}from{transform:translateY(40px)}}
-.glass-card{background:rgba(255,255,255,.1);backdrop-filter:blur(20px);animation:slideIn 1s cubic-bezier(.16,1,.3,1) .4s forwards;opacity:0}
-@keyframes slideIn{to{opacity:1;transform:translateX(0)}from{transform:translateX(-60px)}}
-.btn-glow{box-shadow:0 0 30px rgba(245,158,11,.4);transition:all .3s}
-.btn-glow:hover{box-shadow:0 0 50px rgba(245,158,11,.7);transform:translateY(-2px)}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>УралСпецТранс</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-<header class="fixed top-0 left-0 right-0 z-50 px-6 py-5 flex items-center justify-between backdrop-blur-md bg-opacity-80 bg-slate-900">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center font-bold text-slate-900">УС</div>
-<span class="font-semibold text-lg">УралСпецТранс</span>
-</div>
-<a href="tel:+73433281274" class="hidden md:block text-amber-500 font-medium hover:text-amber-400 transition">+7 (343) 328-12-74</a>
-<a href="https://t.me/mapsyandex" class="px-5 py-2.5 bg-amber-500 text-slate-900 rounded-full font-semibold hover:bg-amber-400 transition">Написать</a>
-</header>
-
-<main class="relative min-h-screen flex flex-col justify-end">
-<div class="absolute inset-0 z-0">
-<img src="hero.jpg" alt="Спецтехника УралСпецТранс" class="w-full h-full object-cover">
-<div class="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-transparent"></div>
-</div>
-
-<div class="relative z-10 px-6 pb-16 max-w-7xl mx-auto">
-<div class="mb-16 anim-up">
-<h1 class="text-5xl md:text-7xl font-bold leading-tight"><span class="text-amber-500">Аренда</span><br>спецтехники</h1>
-<p class="text-xl text-slate-300 mt-4 max-w-2xl">Экскаваторы, бульдозеры, погрузчики — надёжная техника для вашего объекта в&nbsp;Екатеринбурге</p>
-</div>
-
-<div class="grid md:grid-cols-4 gap-6">
-<div class="glass-card p-6 rounded-2xl border border-slate-700">
-<div class="text-amber-500 text-3xl mb-2">⚡</div>
-<div class="font-semibold mb-1">Выезд за&nbsp;2 часа</div>
-<div class="text-sm text-slate-400">Быстрая подача на&nbsp;объект</div>
-</div>
-<div class="glass-card p-6 rounded-2xl border border-slate-700">
-<div class="text-amber-500 text-3xl mb-2">🛡️</div>
-<div class="font-semibold mb-1">Своя техника</div>
-<div class="text-sm text-slate-400">Исправное оборудование</div>
-</div>
-<div class="glass-card p-6 rounded-2xl border border-slate-700">
-<div class="text-amber-500 text-3xl mb-2">💰</div>
-<div class="font-semibold mb-1">Прозрачные цены</div>
-<div class="text-sm text-slate-400">Без скрытых доплат</div>
-</div>
-<div class="glass-card p-6 rounded-2xl border border-slate-700">
-<div class="text-amber-500 text-3xl mb-2">⭐</div>
-<div class="font-semibold mb-1">Гарантия качества</div>
-<div class="text-sm text-slate-400">Проверенные машины</div>
-</div>
-</div>
-</div>
-</main>
-
-<footer class="text-center py-6 px-6 text-xs text-slate-500 border-t border-slate-800">
-Интерактивный концепт создан специально для компании • Дизайн и&nbsp;разработка: <a href="https://kostinyuk.netlify.app" class="text-amber-500 hover:text-amber-400 transition">Валерия Костинюк</a> (kostinyuk.netlify.app)
-</footer>
-<style>@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}.anim-up{animation:fadeUp .8s cubic-bezier(.16,1,.3,1) forwards}.parallax-img{transition:transform .25s ease-out;will-change:transform}</style><script>document.addEventListener('mousemove',e=>{const x=(e.clientX/window.innerWidth-.5)*12,y=(e.clientY/window.innerHeight-.5)*12;document.querySelectorAll('.parallax-img').forEach(el=>{el.style.transform=`translate3d(${x}px,${y}px,0) scale(1.03)`})},{passive:true});</script>
+<body class="min-h-screen relative flex flex-col justify-between bg-[#0B0E14] text-white overflow-hidden">
+    <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-[#0B0E14] via-[#0B0E14]/85 to-transparent"></div>
+    <img src="hero.jpg" class="absolute inset-0 w-full h-full object-cover object-right parallax-img">
+    <header class="relative z-10 max-w-7xl mx-auto w-full px-8 pt-6 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center text-black font-semibold">УС</div>
+            <span class="font-semibold">УралСпецТранс</span>
+        </div>
+        <a href="tel:+73433281274" class="bg-amber-500 text-black font-semibold px-6 py-2.5 rounded-full">+7 (343) 328-12-74</a>
+    </header>
+    <main class="relative z-10 max-w-7xl mx-auto w-full px-8 my-auto">
+        <div class="max-w-2xl text-left anim-up">
+            <h1 class="text-5xl md:text-6xl font-bold leading-[1.08] tracking-tight font-['Cormorant_Garamond']">Аренда спецтехники <br><span class="text-amber-500">в Екатеринбурге</span></h1>
+            <p class="text-white/80 mt-6">Качественная техника для ваших проектов. Быстро, надёжно, профессионально.</p>
+            <a href="https://t.me/mapsyandex" class="bg-amber-500 hover:bg-amber-400 text-black font-semibold px-8 py-4 rounded-full shadow-lg mt-8 inline-block">Оставить заявку</a>
+        </div>
+    </main>
+    <footer class="relative z-10 max-w-7xl mx-auto w-full px-8 pb-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="backdrop-blur-xl bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4">
+                <div class="w-10 h-10 bg-amber-500/10 rounded-full flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z" />
+                    </svg>
+                </div>
+                <div>Широкий выбор техники</div>
+            </div>
+            <div class="backdrop-blur-xl bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4">
+                <div class="w-10 h-10 bg-amber-500/10 rounded-full flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <div>Оперативная доставка</div>
+            </div>
+            <div class="backdrop-blur-xl bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4">
+                <div class="w-10 h-10 bg-amber-500/10 rounded-full flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <div>Гарантия качества</div>
+            </div>
+            <div class="backdrop-blur-xl bg-white/10 border border-white/15 rounded-2xl p-5 flex items-center gap-4">
+                <div class="text-3xl font-bold">4.3</div>
+                <div class="flex gap-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                </div>
+                <div class="text-sm text-white/80">8 отзывов</div>
+            </div>
+        </div>
+    </footer>
+    <div class="text-center text-sm text-white/50 py-4">Интерактивный концепт создан специально для компании • Дизайн и&nbsp;разработка: Валерия Костинюк (kostinyuk.netlify.app)</div>
 </body>
 </html>
